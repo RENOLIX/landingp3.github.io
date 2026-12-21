@@ -115,26 +115,12 @@ typography:
     fontSize: "14px"
     fontWeight: 600
     lineHeight: 1.3
-  seal:
+  masthead-latin:
     fontFamily: "'Rubik Variable', 'Segoe UI', Tahoma, sans-serif"
-    fontSize: "11.5px"
-    fontWeight: 700
-    lineHeight: 1.1
-  seal-wide:
-    fontFamily: "'Rubik Variable', 'Segoe UI', Tahoma, sans-serif"
-    fontSize: "12.5px"
-    fontWeight: 700
-    lineHeight: 1.1
-  seal-big:
-    fontFamily: "'Rubik Variable', 'Segoe UI', Tahoma, sans-serif"
-    fontSize: "16px"
-    fontWeight: 800
-    lineHeight: 1.1
-  seal-big-wide:
-    fontFamily: "'Rubik Variable', 'Segoe UI', Tahoma, sans-serif"
-    fontSize: "18px"
-    fontWeight: 800
-    lineHeight: 1.1
+    fontSize: "11px"
+    fontWeight: 600
+    lineHeight: 1
+    letterSpacing: "0.08em"
 rounded:
   pill: "999px"
   field: "14px"
@@ -230,12 +216,6 @@ components:
     textColor: "{colors.white}"
     rounded: "{rounded.bar}"
     padding: "8px"
-  carton-seal:
-    backgroundColor: "{colors.carton-yellow}"
-    textColor: "{colors.flap-red-deep}"
-    typography: "{typography.seal}"
-    rounded: "{rounded.seal}"
-    size: "86px"
 ---
 
 # Design System: Magigoût
@@ -246,7 +226,7 @@ components:
 
 The page is a Magigoût box unfolded onto the table. Packaging yellow is the ground of everything, the box's red top flap carries the masthead, and the white back label becomes the order form. Each flavour keeps the colour of its own carton, so a pack's contents read as a column of colour swatches and two packs compare row by row like two print proofs side by side.
 
-The system is warm, dense and direct, built for a phone held in one hand. One rounded Arabic sans sets everything from the seal text to the price numerals, always heavy where it matters (800 for prices, counts and titles). Ink is roast brown, never grey. Surfaces are flat colour with printed details (dashed rules, a rotated round seal, pill chips) and only soft, low shadows that lift real objects: the packshots, the paper label, the red button. The page is right to left Arabic (`lang="ar" dir="rtl"`) throughout.
+The system is warm, dense and direct, built for a phone held in one hand. One rounded Arabic sans sets everything from the masthead label to the price numerals, always heavy where it matters (800 for prices, counts and titles). Ink is roast brown, never grey. Surfaces are flat colour with printed details (dashed rules, round radio seals, pill chips) and only soft, low shadows that lift real objects: the packshots, the paper label, the red button. The page is right to left Arabic (`lang="ar" dir="rtl"`) throughout.
 
 The one moment of motion is the stamp: choosing a pack presses its radio like a carton seal, lights that column's chips at full carton colour, and lets the other column recede to a faded print. Nothing enters on scroll.
 
@@ -268,7 +248,7 @@ A packaging palette: saturated carton yellow and flap red, roast-brown ink, warm
 
 ### Secondary
 - **Flap Red** (`flap-red`): the masthead flap, the اطلب الآن button, the selected radio stamp, the sent stamp, error borders, text selection and the native accent colour.
-- **Deep Flap Red** (`flap-red-deep`): the red at text weight. Prices on the paper label and in the totals row, error text, the seal lettering and dashed ring, the footer slogan, the flap's bottom fold (5px), and the button's hover and sending state.
+- **Deep Flap Red** (`flap-red-deep`): the red at text weight. Prices on the paper label and in the totals row, error text, the footer slogan, the flap's bottom fold (5px), and the button's hover and sending state.
 
 ### Tertiary: the flavour colour code
 Each flavour chip is filled with its carton colour, with text chosen for at least 4.5:1: **Chicken** (`flavour-chicken`, white text), **Lamb** (`flavour-lamb`, white), **Beef** (`flavour-beef`, white), **Cheese** (`flavour-cheese`, roast ink), **Harira** (`flavour-harira`, white), **Vegetable** (`flavour-vegetable`, text #1e2a0c), **Chicken and vegetable** (`flavour-chicken-vegetable`, white), **Garlic and parsley** (`flavour-garlic-parsley`, beef-green text and border), **Tomato** (`flavour-tomato`, white), **Saffron** (`flavour-saffron`, white), **Smen** (`flavour-smen`, roast-ink text and border). The source of truth is `src/data/flavours.js`; a new flavour takes its colour from its own box and a text colour that clears 4.5:1.
@@ -315,7 +295,7 @@ Each flavour chip is filled with its carton colour, with text chosen for at leas
 - **Label** (700, 15.5px): field labels and legends; row heads at 15px.
 - **Pack Name** (700, 16px; **Pack Name Wide** 19px from 720px): the name beside each pack's radio seal.
 - **Chip** (600, 14px, 15px from 720px): flavour chips, errors and the cash-on-delivery line.
-- **Seal** (700, 11.5px; **Seal Wide** 12.5px from 720px): the small line of the cash-on-delivery seal. **Seal Big** (800, 16px; **Seal Big Wide** 18px from 720px) sets its first word. The small Latin name under the masthead label is 11px/600 at 0.08em.
+- The small Latin name under the masthead label is 11px/600 at 0.08em.
 
 ### Named Rules
 **The One Face Rule.** Rubik sets every word and numeral. Hierarchy comes from weight (500 to 800) and size, never from a second family.
@@ -342,7 +322,7 @@ Depth comes from flat stacked materials (yellow ground, red flap, paper label) w
 
 ## Shapes
 
-Rounded carton forms. Chips, price pills and the masthead label are full pills (999px). Controls are softly rounded (14px fields and options, 16px buttons, 18px sticky bar); the paper label (24px) and pack tiles (22px) are the largest radii. Seals and radios are perfect circles. Printed details recur: dashed rules between rows, dashed recap and summary borders, a dashed ring inside the cash-on-delivery seal, and the seal itself rotated -10deg like a sticker. Borders are heavy and solid (2px ink on fields and the panel, 2.5px on radios, 1.5px on chips). Arrows and icons are drawn inline SVG in one stroke weight.
+Rounded carton forms. Chips, price pills and the masthead label are full pills (999px). Controls are softly rounded (14px fields and options, 16px buttons, 18px sticky bar); the paper label (24px) and pack tiles (22px) are the largest radii. Seals and radios are perfect circles. Printed details recur: dashed rules between rows, dashed recap and summary borders, and the round radio seals that stamp the chosen pack. Borders are heavy and solid (2px ink on fields and the panel, 2.5px on radios, 1.5px on chips). Arrows and icons are drawn inline SVG in one stroke weight.
 
 ## Components
 
@@ -370,7 +350,7 @@ Big, red and thumb-sized.
 - **Error:** red border, Error Field Blush fill, and a deep-red 14px/600 message with an alert icon below the field. Form-level problems use a red-bordered alert block on Alert Blush.
 
 ### Navigation
-None. The masthead flap is the only header: a red band with a centred white pill label (ring of red inside white) and the cash-on-delivery seal at the inline start.
+None. The masthead flap is the only header: a red band with a centred white pill label (ring of red inside white), nothing else.
 
 ### Radio Seal (signature)
 A 26px circle with a 2.5px ink ring on paper. Selecting it fills it flap red with a deep-red ring and stamps a white check in: `stamp` keyframes from `scale(1.6) rotate(-16deg)` to none, 0.34s on the exponential ease-out (`cubic-bezier(0.16, 1, 0.3, 1)`), transform only, from a visible state. The sent confirmation reuses the same stamp at 64px (0.42s).

@@ -464,21 +464,9 @@
         "displayName": "Chip",
         "purpose": "Flavour chips, errors, cash-on-delivery line (15px chips from 720px)."
       },
-      "seal": {
-        "displayName": "Seal",
-        "purpose": "Small line of the cash-on-delivery seal."
-      },
-      "seal-wide": {
-        "displayName": "Seal Wide",
-        "purpose": "Seal small line from 720px."
-      },
-      "seal-big": {
-        "displayName": "Seal Big",
-        "purpose": "First word of the seal."
-      },
-      "seal-big-wide": {
-        "displayName": "Seal Big Wide",
-        "purpose": "Seal first word from 720px."
+      "masthead-latin": {
+        "displayName": "Masthead Latin",
+        "purpose": "The small Latin brand name under the masthead label."
       }
     },
     "shadows": [
@@ -617,10 +605,10 @@
     {
       "name": "Masthead Flap",
       "kind": "nav",
-      "refersTo": "carton-seal",
-      "description": "The red top flap: centred white pill label and the rotated cash-on-delivery seal.",
-      "html": "<header class=\"ds-flap\" dir=\"rtl\"><div class=\"ds-flap__in\"><p class=\"ds-flap__label\"><span class=\"ds-flap__name\">ماجيقو</span><span class=\"ds-flap__latin\" lang=\"fr\">Magigoût</span></p><p class=\"ds-flap__seal\"><b>الدفع</b><span>عند الاستلام</span></p></div></header>",
-      "css": ":host{--yellow:#f5c92b;--yellow-deep:#e5b51d;--yellow-tint:#fff4c7;--red:#b5130e;--red-deep:#8c0f0b;--ink:#2b1709;--ink-soft:#5a3a1f;--ink-faint:rgb(43 23 9 / 0.32);--line:#a07a52;--paper:#fffef8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:\"Rubik Variable\",\"Segoe UI\",Tahoma,sans-serif;color:var(--ink)} .ds-flap{background:var(--red);color:#fff;border-bottom:5px solid var(--red-deep);box-shadow:0 8px 16px -10px rgb(74 8 4 / .6)} .ds-flap__in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:12px 14px 14px} .ds-flap__label{grid-column:2;grid-row:1;display:grid;justify-items:center;margin:0;padding:3px 26px 7px;border-radius:999px;background:#fff;color:var(--red);box-shadow:inset 0 0 0 2px var(--red),0 0 0 3px #fff,0 6px 12px -6px rgb(74 8 4 / .7)} .ds-flap__name{font-size:27px;font-weight:800;line-height:1.2} .ds-flap__latin{font-size:11px;font-weight:600;letter-spacing:.08em;line-height:1;color:var(--ink-soft)} .ds-flap__seal{grid-column:1;grid-row:1;justify-self:start;width:86px;height:86px;margin:0;display:grid;place-content:center;border-radius:50%;text-align:center;line-height:1.1;background:var(--yellow);color:var(--red-deep);outline:1.5px dashed var(--red-deep);outline-offset:-6px;transform:rotate(-10deg)} .ds-flap__seal b{font-size:16px;font-weight:800} .ds-flap__seal span{font-size:11.5px;font-weight:700}"
+      "refersTo": "masthead-flap",
+      "description": "The red top flap: a centred white pill label, nothing else.",
+      "html": "<header class=\"ds-flap\" dir=\"rtl\"><div class=\"ds-flap__in\"><p class=\"ds-flap__label\"><span class=\"ds-flap__name\">ماجيقو</span><span class=\"ds-flap__latin\" lang=\"fr\">Magigoût</span></p></div></header>",
+      "css": ":host{--yellow:#f5c92b;--yellow-deep:#e5b51d;--yellow-tint:#fff4c7;--red:#b5130e;--red-deep:#8c0f0b;--ink:#2b1709;--ink-soft:#5a3a1f;--ink-faint:rgb(43 23 9 / 0.32);--line:#a07a52;--paper:#fffef8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:\"Rubik Variable\",\"Segoe UI\",Tahoma,sans-serif;color:var(--ink)} .ds-flap{background:var(--red);color:#fff;border-bottom:5px solid var(--red-deep);box-shadow:0 8px 16px -10px rgb(74 8 4 / .6)} .ds-flap__in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:12px 14px 14px} .ds-flap__label{grid-column:2;grid-row:1;display:grid;justify-items:center;margin:0;padding:3px 26px 7px;border-radius:999px;background:#fff;color:var(--red);box-shadow:inset 0 0 0 2px var(--red),0 0 0 3px #fff,0 6px 12px -6px rgb(74 8 4 / .7)} .ds-flap__name{font-size:27px;font-weight:800;line-height:1.2} .ds-flap__latin{font-size:11px;font-weight:600;letter-spacing:.08em;line-height:1;color:var(--ink-soft)}"
     },
     {
       "name": "Sticky Order Bar",
@@ -633,7 +621,7 @@
   ],
   "narrative": {
     "northStar": "The Carton Opened Flat",
-    "overview": "The page is a Magigoût box unfolded onto the table. Packaging yellow is the ground of everything, the box's red top flap carries the masthead, and the white back label becomes the order form. Each flavour keeps the colour of its own carton, so a pack's contents read as a column of colour swatches and two packs compare row by row like two print proofs side by side.\n\nThe system is warm, dense and direct, built for a phone held in one hand. One rounded Arabic sans sets everything from the seal text to the price numerals, always heavy where it matters (800 for prices, counts and titles). Ink is roast brown, never grey. Surfaces are flat colour with printed details (dashed rules, a rotated round seal, pill chips) and only soft, low shadows that lift real objects: the packshots, the paper label, the red button. The page is right to left Arabic (`lang=\"ar\" dir=\"rtl\"`) throughout.\n\nThe one moment of motion is the stamp: choosing a pack presses its radio like a carton seal, lights that column's chips at full carton colour, and lets the other column recede to a faded print. Nothing enters on scroll.",
+    "overview": "The page is a Magigoût box unfolded onto the table. Packaging yellow is the ground of everything, the box's red top flap carries the masthead, and the white back label becomes the order form. Each flavour keeps the colour of its own carton, so a pack's contents read as a column of colour swatches and two packs compare row by row like two print proofs side by side.\n\nThe system is warm, dense and direct, built for a phone held in one hand. One rounded Arabic sans sets everything from the masthead label to the price numerals, always heavy where it matters (800 for prices, counts and titles). Ink is roast brown, never grey. Surfaces are flat colour with printed details (dashed rules, round radio seals, pill chips) and only soft, low shadows that lift real objects: the packshots, the paper label, the red button. The page is right to left Arabic (`lang=\"ar\" dir=\"rtl\"`) throughout.\n\nThe one moment of motion is the stamp: choosing a pack presses its radio like a carton seal, lights that column's chips at full carton colour, and lets the other column recede to a faded print. Nothing enters on scroll.",
     "keyCharacteristics": [
       "Carton yellow ground, red flap masthead, white paper label for the form.",
       "One colour per flavour, taken from the real boxes, as solid pill chips.",

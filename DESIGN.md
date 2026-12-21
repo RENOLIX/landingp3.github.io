@@ -1,6 +1,6 @@
 ---
 name: Magigoût
-description: The flavour colour code. A Magigoût carton opened flat, where every flavour keeps the colour of its own box.
+description: A Magigoût carton opened flat. Yellow ground, red flap, two packs with their contents written out under drawn arrows, and the white back label as the order form.
 colors:
   carton-yellow: "#f5c92b"
   carton-yellow-deep: "#e5b51d"
@@ -17,17 +17,6 @@ colors:
   error-field: "#fff6f4"
   alert-fill: "#fff1ec"
   whatsapp: "#1f6b35"
-  flavour-chicken: "#b5130e"
-  flavour-lamb: "#733919"
-  flavour-beef: "#2b6b1e"
-  flavour-cheese: "#de8312"
-  flavour-harira: "#7e1f12"
-  flavour-vegetable: "#6e9f2f"
-  flavour-chicken-vegetable: "#c8461a"
-  flavour-garlic-parsley: "#f3eedc"
-  flavour-tomato: "#d7301b"
-  flavour-saffron: "#7b3f8c"
-  flavour-smen: "#f7dc6f"
 typography:
   display:
     fontFamily: "'Rubik Variable', 'Segoe UI', Tahoma, sans-serif"
@@ -65,18 +54,43 @@ typography:
     fontSize: "22px"
     fontWeight: 800
     lineHeight: 1.3
-  count:
+  list-count:
+    fontFamily: "'Rubik Variable', 'Segoe UI', Tahoma, sans-serif"
+    fontSize: "22px"
+    fontWeight: 800
+    lineHeight: 1.3
+    fontFeature: "tnum"
+  list-count-wide:
     fontFamily: "'Rubik Variable', 'Segoe UI', Tahoma, sans-serif"
     fontSize: "27px"
     fontWeight: 800
-    lineHeight: 1.1
+    lineHeight: 1.3
     fontFeature: "tnum"
-  count-wide:
+  list-item:
     fontFamily: "'Rubik Variable', 'Segoe UI', Tahoma, sans-serif"
-    fontSize: "30px"
-    fontWeight: 800
-    lineHeight: 1.1
-    fontFeature: "tnum"
+    fontSize: "16px"
+    fontWeight: 700
+    lineHeight: 1.3
+  list-item-wide:
+    fontFamily: "'Rubik Variable', 'Segoe UI', Tahoma, sans-serif"
+    fontSize: "17px"
+    fontWeight: 700
+    lineHeight: 1.3
+  list-unit:
+    fontFamily: "'Rubik Variable', 'Segoe UI', Tahoma, sans-serif"
+    fontSize: "14px"
+    fontWeight: 500
+    lineHeight: 1.5
+  list-flavours:
+    fontFamily: "'Rubik Variable', 'Segoe UI', Tahoma, sans-serif"
+    fontSize: "15px"
+    fontWeight: 600
+    lineHeight: 1.45
+  list-flavours-wide:
+    fontFamily: "'Rubik Variable', 'Segoe UI', Tahoma, sans-serif"
+    fontSize: "16px"
+    fontWeight: 600
+    lineHeight: 1.45
   action:
     fontFamily: "'Rubik Variable', 'Segoe UI', Tahoma, sans-serif"
     fontSize: "20px"
@@ -110,11 +124,11 @@ typography:
     fontSize: "15.5px"
     fontWeight: 700
     lineHeight: 1.5
-  chip:
+  error:
     fontFamily: "'Rubik Variable', 'Segoe UI', Tahoma, sans-serif"
     fontSize: "14px"
     fontWeight: 600
-    lineHeight: 1.3
+    lineHeight: 1.5
   masthead-latin:
     fontFamily: "'Rubik Variable', 'Segoe UI', Tahoma, sans-serif"
     fontSize: "11px"
@@ -174,13 +188,6 @@ components:
     padding: "0 22px"
     height: "58px"
     width: "100%"
-  input-field-error:
-    backgroundColor: "{colors.error-field}"
-  alert:
-    backgroundColor: "{colors.alert-fill}"
-    textColor: "{colors.flap-red-deep}"
-    rounded: "{rounded.field}"
-    padding: "12px 14px"
   input-field:
     backgroundColor: "{colors.white}"
     textColor: "{colors.roast-ink}"
@@ -188,6 +195,13 @@ components:
     rounded: "{rounded.field}"
     padding: "12px 14px"
     height: "52px"
+  input-field-error:
+    backgroundColor: "{colors.error-field}"
+  alert:
+    backgroundColor: "{colors.alert-fill}"
+    textColor: "{colors.flap-red-deep}"
+    rounded: "{rounded.field}"
+    padding: "12px 14px"
   option-card:
     backgroundColor: "{colors.white}"
     textColor: "{colors.roast-ink}"
@@ -195,10 +209,18 @@ components:
     padding: "10px"
   option-card-on:
     backgroundColor: "{colors.yellow-tint}"
-  flavour-chip:
-    typography: "{typography.chip}"
-    rounded: "{rounded.pill}"
-    padding: "3px 11px 5px"
+  contents-item:
+    textColor: "{colors.roast-ink}"
+    typography: "{typography.list-item}"
+    padding: "10px 4px 11px"
+  contents-unit:
+    textColor: "{colors.roast-ink-soft}"
+    typography: "{typography.list-unit}"
+  contents-flavours:
+    textColor: "{colors.flap-red-deep}"
+    typography: "{typography.list-flavours}"
+  contents-receded:
+    textColor: "{colors.roast-ink-soft}"
   radio-seal:
     backgroundColor: "{colors.label-paper}"
     rounded: "{rounded.seal}"
@@ -224,39 +246,36 @@ components:
 
 **Creative North Star: "The Carton Opened Flat"**
 
-The page is a Magigoût box unfolded onto the table. Packaging yellow is the ground of everything, the box's red top flap carries the masthead, and the white back label becomes the order form. Each flavour keeps the colour of its own carton, so a pack's contents read as a column of colour swatches and two packs compare row by row like two print proofs side by side.
+The page is a Magigoût box unfolded onto the table. Packaging yellow is the ground of everything, the box's red top flap carries the masthead, and the white back label becomes the order form. The two packs stand side by side as cut-out packshots, and a drawn arrow under each points down to that pack's contents, written out as a plain list: how many boxes of what, how many units per box, and which flavours.
 
-The system is warm, dense and direct, built for a phone held in one hand. One rounded Arabic sans sets everything from the masthead label to the price numerals, always heavy where it matters (800 for prices, counts and titles). Ink is roast brown, never grey. Surfaces are flat colour with printed details (dashed rules, round radio seals, pill chips) and only soft, low shadows that lift real objects: the packshots, the paper label, the red button. The page is right to left Arabic (`lang="ar" dir="rtl"`) throughout.
+The system is warm, dense and direct, built for a phone held in one hand. One rounded Arabic sans sets everything from the masthead label to the price numerals, always heavy where it matters (800 for prices, counts and titles). Ink is roast brown, never grey. Surfaces are flat colour with printed details (dashed rules, round radio seals) and only soft, low shadows that lift real objects: the packshots, the paper label, the red button. The page is right to left Arabic (`lang="ar" dir="rtl"`) throughout.
 
-The one moment of motion is the stamp: choosing a pack presses its radio like a carton seal, lights that column's chips at full carton colour, and lets the other column recede to a faded print. Nothing enters on scroll.
+The one moment of motion is the stamp: choosing a pack presses its radio like a carton seal, and the other pack recedes, its photo faded and its list in soft roast. Nothing enters on scroll.
 
 **Key Characteristics:**
 - Carton yellow ground, red flap masthead, white paper label for the form.
-- One colour per flavour, taken from the real boxes, as solid pill chips.
+- Each pack's contents written as text under a drawn arrow: bold count and item, units, flavours in deep red.
 - One typeface, Rubik Variable, self-hosted; weight does the hierarchy.
 - Roast-brown ink at every text and focus level; red is a reserved signal.
-- The chosen column is lit, the other recedes as a print tint.
+- The chosen pack stays at full strength, the other recedes to soft roast.
 - One authored motion, the stamp; everything else is short colour and opacity.
 
 ## Colors
 
-A packaging palette: saturated carton yellow and flap red, roast-brown ink, warm paper, and a fixed set of flavour colours lifted from the boxes.
+A packaging palette: saturated carton yellow and flap red, roast-brown ink and warm paper.
 
 ### Primary
-- **Carton Yellow** (`carton-yellow`): the ground of the whole page, behind the packs, the swatch rows and the sticky bar's price. The page has no white or grey background anywhere outside the paper label.
+- **Carton Yellow** (`carton-yellow`): the ground of the whole page, behind the packs, the contents lists and the sticky bar's price. The page has no white or grey background anywhere outside the paper label.
 - **Deep Carton Yellow** (`carton-yellow-deep`): the footer band and the scrollbar track; the yellow one fold further down the box.
 
 ### Secondary
-- **Flap Red** (`flap-red`): the masthead flap, the اطلب الآن button, the selected radio stamp, the sent stamp, error borders, text selection and the native accent colour.
-- **Deep Flap Red** (`flap-red-deep`): the red at text weight. Prices on the paper label and in the totals row, error text, the footer slogan, the flap's bottom fold (5px), and the button's hover and sending state.
-
-### Tertiary: the flavour colour code
-Each flavour chip is filled with its carton colour, with text chosen for at least 4.5:1: **Chicken** (`flavour-chicken`, white text), **Lamb** (`flavour-lamb`, white), **Beef** (`flavour-beef`, white), **Cheese** (`flavour-cheese`, roast ink), **Harira** (`flavour-harira`, white), **Vegetable** (`flavour-vegetable`, text #1e2a0c), **Chicken and vegetable** (`flavour-chicken-vegetable`, white), **Garlic and parsley** (`flavour-garlic-parsley`, beef-green text and border), **Tomato** (`flavour-tomato`, white), **Saffron** (`flavour-saffron`, white), **Smen** (`flavour-smen`, roast-ink text and border). The source of truth is `src/data/flavours.js`; a new flavour takes its colour from its own box and a text colour that clears 4.5:1.
+- **Flap Red** (`flap-red`): the masthead flap, the اطلب الآن button, the selected radio stamp, the sent stamp, error borders, text selection, the caret and the native accent colour.
+- **Deep Flap Red** (`flap-red-deep`): the red at text weight. Prices on the paper label, the flavour line of each contents item, error text, the footer slogan, the flap's bottom fold (5px), and the button's hover and sending state.
 
 ### Neutral
-- **Roast Ink** (`roast-ink`): all primary text, field and panel borders, the order header rule, focus rings, the radio ring at rest, the drawn arrows and the sticky bar's body.
-- **Soft Roast** (`roast-ink-soft`): secondary text (subtitles, units, summary terms, footer text) and every text in the receded column.
-- **Faint Roast** (`roast-ink-faint`): dashed rules and empty-cell outlines, used only on yellow surfaces.
+- **Roast Ink** (`roast-ink`): all primary text, the contents counts and items, field and panel borders, the order header rule, focus rings, the radio ring at rest, the drawn arrows and the sticky bar's body.
+- **Soft Roast** (`roast-ink-soft`): secondary text (subtitles, units per box, summary terms, footer text) and every text in the receded pack, its flavour line included.
+- **Faint Roast** (`roast-ink-faint`): the 2px dashed rules between contents items and above the footer, used only on yellow surfaces.
 - **Roast Line** (`roast-line`): the solid rule and control edge on the paper label: unselected option cards, the dashed summary and recap borders. About 3.9:1 on white, so it is for edges, never text.
 - **Label Paper** (`label-paper`): the order panel and the unselected radio fill. Inputs and option cards sit on pure white inside it.
 - **Yellow Tint** (`yellow-tint`): the selected option card on the paper label.
@@ -268,11 +287,9 @@ Each flavour chip is filled with its carton colour, with text chosen for at leas
 - **WhatsApp Green** (`whatsapp`): only the full-width WhatsApp hand-off button, shown when orders are routed through WhatsApp and the visitor must send the message to finish. It is the one colour outside the carton palette, and it belongs to that channel alone.
 
 ### Named Rules
-**The Reserved Red Rule.** Red marks five things only: the masthead flap, prices on the paper label, the اطلب الآن button, the selected radio stamp, and errors. Headers are ink on paper over an ink rule. Red never marks focus.
+**The Reserved Red Rule.** Red marks six things only: the masthead flap, prices on the paper label, the flavour line in the contents lists (deep red, text weight), the اطلب الآن button, the selected radio stamp, and errors. Headers are ink on paper over an ink rule. Red never marks focus.
 
 **The Roast Ink Rule.** Text, rules and focus are roast brown at three strengths (ink, soft, faint). No neutral grey enters the page.
-
-**The Print Tint Rule.** A receded chip is `color-mix(in srgb, <chip colour> 22%, carton-yellow)` with a border at 75% chip colour and soft-roast text. 22% is a ceiling set by contrast: harira at 22% is the floor case at about 4.54:1 against 14px soft-roast labels. A stronger tint requires a darker label.
 
 ## Typography
 
@@ -288,23 +305,26 @@ Each flavour chip is filled with its carton colour, with text chosen for at leas
 - **Masthead** (800, 27px; **Masthead Wide** 32px from 720px): the set-text name on the flap label.
 - **Slogan** (800, 21px): the footer slogan in deep red.
 - **Title** (800, 22px, 1.3): the order panel header and the sent confirmation.
-- **Count** (800, 27px; **Count Wide** 30px from 720px, tabular): the box counts in each swatch cell, with the count word at 15px/600.
+- **List Count** (800, 22px; **List Count Wide** 27px from 720px, tabular): the bold box count that opens each contents item.
+- **List Item** (700, 16px, 1.3; **List Item Wide** 17px from 720px): the item after the count, in ink.
+- **List Unit** (500, 14px): the units per box, in soft roast.
+- **List Flavours** (600, 15px, 1.45, balanced wrap; **List Flavours Wide** 16px from 720px): the flavours joined with "، ", in deep flap red.
 - **Action** (800, 20px): the order and WhatsApp buttons. **Action Compact** (800, 17px) sets the sticky bar button and the ghost button.
 - **Sticky Price** (800, 19px): the chosen pack's price in carton yellow on the sticky bar.
 - **Body** (400, 16px, 1.5): running text and field values. Fields stay at 16px so phones never zoom.
-- **Label** (700, 15.5px): field labels and legends; row heads at 15px.
+- **Label** (700, 15.5px): field labels and legends.
 - **Pack Name** (700, 16px; **Pack Name Wide** 19px from 720px): the name beside each pack's radio seal.
-- **Chip** (600, 14px, 15px from 720px): flavour chips, errors and the cash-on-delivery line.
+- **Error** (600, 14px): field error messages in deep red. The cash-on-delivery line is 14.5px/500 in soft roast.
 - The small Latin name under the masthead label is 11px/600 at 0.08em.
 
 ### Named Rules
 **The One Face Rule.** Rubik sets every word and numeral. Hierarchy comes from weight (500 to 800) and size, never from a second family.
 
-**The Heavy Number Rule.** Prices and counts are 800 with tabular numerals; their units are smaller and lighter beside them.
+**The Heavy Number Rule.** Prices and counts are 800 with tabular numerals; their units and items are smaller and lighter beside them.
 
 ## Layout
 
-A single centred column, max 760px, padded 12px on phones and 24px from 720px. The two packs and every contents row share one two-column grid (1fr 1fr, 10px gap, 28px from 720px), so a row of swatches lines up across both packs. Rows are separated by 2px dashed faint-roast rules. The order panel follows in the same column (30px above, 44px wide) with 18px between fields, padded 18px 16px 20px and 26px 32px 28px wide. A fixed sticky bar (max 560px, 10px from the edges plus safe area) carries the chosen pack and اطلب الآن once the form is off screen. The footer is a full-width deep-yellow band with 96px bottom padding to clear the bar. Spacing is a tight 4/6/8/10/14/16 rhythm with 24 to 40px between major blocks. One breakpoint (720px) enlarges type and gaps; the layout never reflows to a different structure.
+A single centred column, max 760px, padded 12px on phones and 24px from 720px. The two packs, the arrows and the two contents lists share one two-column structure (1fr 1fr, 10px gap, 28px from 720px), so each list sits directly under its own pack and arrow. Each list is a centred stack of items, padded 10px 4px 11px, separated by 2px dashed faint-roast rules; each list runs to its own length. The order panel follows in the same column (30px above, 44px wide) with 18px between fields, padded 18px 16px 20px and 26px 32px 28px wide. A fixed sticky bar (max 560px, 10px from the edges plus safe area) carries the chosen pack and اطلب الآن once the form is off screen. The footer is a full-width deep-yellow band with 96px bottom padding to clear the bar. Spacing is a tight 4/6/8/10/14/16 rhythm with 24 to 40px between major blocks. One breakpoint (720px) enlarges type and gaps; the layout never reflows to a different structure.
 
 ## Elevation & Depth
 
@@ -312,6 +332,7 @@ Depth comes from flat stacked materials (yellow ground, red flap, paper label) w
 
 ### Shadow Vocabulary
 - **Flap fold** (`box-shadow: 0 8px 16px -10px rgb(74 8 4 / 0.6)`): under the masthead flap.
+- **Flap label** (`box-shadow: inset 0 0 0 2px #b5130e, 0 0 0 3px #fff, 0 6px 12px -6px rgb(74 8 4 / 0.7)`): the red-in-white ring and contact shadow of the masthead label.
 - **Packshot** (`filter: drop-shadow(0 8px 9px rgb(90 50 0 / 0.3))`): under the cut-out packs; 0.16 when receded.
 - **Paper label** (`box-shadow: 0 22px 40px -26px rgb(74 40 0 / 0.8)`): under the order panel.
 - **Red button** (`box-shadow: 0 12px 20px -12px rgb(140 15 11 / 0.9)`): under the full-width order button.
@@ -322,7 +343,7 @@ Depth comes from flat stacked materials (yellow ground, red flap, paper label) w
 
 ## Shapes
 
-Rounded carton forms. Chips, price pills and the masthead label are full pills (999px). Controls are softly rounded (14px fields and options, 16px buttons, 18px sticky bar); the paper label (24px) and pack tiles (22px) are the largest radii. Seals and radios are perfect circles. Printed details recur: dashed rules between rows, dashed recap and summary borders, and the round radio seals that stamp the chosen pack. Borders are heavy and solid (2px ink on fields and the panel, 2.5px on radios, 1.5px on chips). Arrows and icons are drawn inline SVG in one stroke weight.
+Rounded carton forms. The masthead label and the button's price pill are full pills (999px). Controls are softly rounded (14px fields and options, 16px buttons, 18px sticky bar); the paper label (24px) and pack tiles (22px) are the largest radii. Radios and the sent stamp are perfect circles. Printed details recur: dashed rules between contents items, dashed recap and summary borders, and the round radio seals that stamp the chosen pack. Borders are heavy and solid (2px ink on fields and the panel, 2.5px on radios). Arrows and icons are drawn inline SVG in one stroke weight.
 
 ## Components
 
@@ -335,9 +356,11 @@ Big, red and thumb-sized.
 - **WhatsApp:** WhatsApp green, white 20px/800 text, 58px tall, full width; only for the WhatsApp hand-off step.
 - **Link button:** roast-ink 700 underlined text for "start over".
 
-### Chips
-- **Style:** pill, carton colour fill, matching border (or the flavour's line colour for the light garlic-parsley and smen), 14px/600 text.
-- **State:** in the chosen or undecided column, full carton colour. In the receded column, a print tint (see the Print Tint Rule). Empty cells show "ما كاينش" in a dashed faint-roast pill.
+### Contents List
+Plain written contents under each pack's arrow (`.contents` > `ul.list[data-pack]` > `li.list__item`).
+- **Item:** three centred lines: the count (List Count, 800, tabular) and item (List Item, 700) in ink; the units per box (List Unit) in soft roast, omitted when the item has none; the flavours joined with "، " (List Flavours) in deep flap red.
+- **Rules:** 2px dashed faint-roast rule between items, none above the first.
+- **State:** before a choice, both lists are at full strength. Once a pack is chosen, the other pack's list turns soft roast throughout, flavour line included.
 
 ### Cards / Containers
 - **Order panel (the white back label):** label-paper, 2px roast-ink border, 24px radius, paper-label shadow, header in 22px/800 ink over a 2px ink rule.
@@ -350,13 +373,13 @@ Big, red and thumb-sized.
 - **Error:** red border, Error Field Blush fill, and a deep-red 14px/600 message with an alert icon below the field. Form-level problems use a red-bordered alert block on Alert Blush.
 
 ### Navigation
-None. The masthead flap is the only header: a red band with a centred white pill label (ring of red inside white), nothing else.
+None. The masthead flap is the only header: a red band with a centred white pill label (ring of red inside white) holding ماجيقو and the small Latin name, nothing else.
 
 ### Radio Seal (signature)
 A 26px circle with a 2.5px ink ring on paper. Selecting it fills it flap red with a deep-red ring and stamps a white check in: `stamp` keyframes from `scale(1.6) rotate(-16deg)` to none, 0.34s on the exponential ease-out (`cubic-bezier(0.16, 1, 0.3, 1)`), transform only, from a visible state. The sent confirmation reuses the same stamp at 64px (0.42s).
 
-### Pack Tile and Receded Column (signature)
-Each pack is a whole-tile radio: cut-out packshot, radio seal, name, display price. Once a choice exists, the other tile's photo fades to opacity .62 and saturate .25, its name, price and cells turn soft roast, and its chips become print tints, all in 0.28s colour and opacity transitions. On hover-capable devices a packshot lifts 4px and a receded one recovers most of its colour.
+### Pack Tile and Receded Pack (signature)
+Each pack is a whole-tile radio: cut-out packshot, radio seal, name, display price. Once a choice exists, the other tile's photo fades to opacity .62 and saturate .25, and its name, price and contents list turn soft roast, in 0.28s colour and opacity transitions. On hover-capable devices a packshot lifts 4px and a receded one recovers most of its colour.
 
 ### Sticky Order Bar
 A roast-ink bar with the pack name, its price in carton yellow and a small red اطلب الآن button. It slides up in 0.36s on the ease-out once a pack is chosen and the form is off screen, and is inert while hidden.
@@ -365,19 +388,19 @@ A roast-ink bar with the pack name, its price in carton yellow and a small red �
 
 ### Do:
 - **Do** keep carton yellow as the page ground and the paper label as the only white surface.
-- **Do** give every flavour its own carton colour and a text colour that clears 4.5:1; keep the colours in `src/data/flavours.js`.
-- **Do** recede the unchosen option as a print: opacity .62 and saturate .25 on photos, soft-roast text, chips at 22% tint with a 75% border.
+- **Do** write each pack's contents as text under its own drawn arrow: bold count and item in ink, units in soft roast, flavours in deep red joined with "، ".
+- **Do** recede the unchosen pack: opacity .62 and saturate .25 on its photo, soft-roast text on its name, price and whole list.
 - **Do** keep focus rings roast ink (3px, 3px offset; 2px offset on fields).
 - **Do** set prices and counts at 800 with tabular numerals, units smaller beside them.
 - **Do** keep the stamp the one authored motion: transform only, from a visible state, on `cubic-bezier(0.16, 1, 0.3, 1)`; other changes are 0.15 to 0.36s colour, opacity and position transitions, and reduced motion collapses them all.
 - **Do** write Arabic right to left, with phone numbers isolated (`bdi`, `dir="ltr"` inputs aligned right).
 
 ### Don't:
-- **Don't** use red for headers, focus, decoration or anything outside the five reserved uses.
+- **Don't** use red for headers, focus, decoration or anything outside the six reserved uses.
 - **Don't** use neutral grey for text, borders or shadows; use the roast-ink strengths.
-- **Don't** raise the receded chip tint above 22% without darkening its label.
 - **Don't** use roast-line for text; it is an edge colour at about 3.9:1.
 - **Don't** use faint roast on the paper label; it belongs to yellow surfaces.
 - **Don't** add a second typeface or a system display face.
 - **Don't** add scroll-triggered entrances, timers, counters or urgency devices.
 - **Don't** use white product cards or a grey page; the packs sit directly on yellow.
+- **Don't** point arrows at the photo's baked-in captions; they lead to the written list.

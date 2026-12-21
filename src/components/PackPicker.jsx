@@ -66,7 +66,7 @@ export default function PackPicker({ choice, onChoose }) {
                     <b>{c.count}</b> {row.item}
                   </p>
                   {row.unit && <p className="list__unit">{row.unit}</p>}
-                  {flavours !== 'حريرة' || row.key !== 'harira' ? <p className="list__flavours">{flavours}</p> : null}
+                  {flavours !== row.item.replace('كيس ', '') && <p className="list__flavours">{flavours}</p>}
                 </li>
               )
             })}

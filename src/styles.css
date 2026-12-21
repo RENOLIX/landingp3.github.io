@@ -1,6 +1,6 @@
-/* Magigoût · le code couleur des saveurs.
+/* Magigoût · deux packs et leur bon de commande.
    Le fond est le jaune des boîtes, le bandeau est leur rabat rouge,
-   chaque saveur garde la couleur de son carton. */
+   le formulaire est l'étiquette blanche du dos de la boîte. */
 
 :root {
   --yellow: #f5c92b;
@@ -179,6 +179,7 @@ textarea {
   font-weight: 800;
   line-height: 1.2;
   text-wrap: balance;
+  transition: color 0.28s var(--ease-out);
 }
 
 .intro p {
@@ -260,7 +261,7 @@ textarea {
   font-weight: 700;
 }
 
-/* The chosen pack is carried by its stamp and its lit chips. The other one recedes
+/* The chosen pack is carried by its stamp. The other one recedes
    to a faded print: the photo loses its colour, the text stays readable. */
 .packs[data-choice] .pack:not(.is-selected) .pack__shot img {
   opacity: 0.62;

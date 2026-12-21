@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T17:58:10.339Z",
+  "generatedAt": "2026-12-21T18:20:18.468Z",
   "title": "Design System: Magigoût",
   "extensions": {
     "colorMeta": {
@@ -228,171 +228,6 @@
           "#b3deb9",
           "#d7f9dc"
         ]
-      },
-      "flavour-chicken": {
-        "role": "tertiary",
-        "displayName": "Chicken Red",
-        "canonical": "oklch(49.2% 0.193 29.0)",
-        "tonalRamp": [
-          "#260000",
-          "#540000",
-          "#870000",
-          "#bb1d16",
-          "#e44f41",
-          "#ff8675",
-          "#ffb4a5",
-          "#ffd9cd"
-        ]
-      },
-      "flavour-lamb": {
-        "role": "tertiary",
-        "displayName": "Lamb Brown",
-        "canonical": "oklch(41.4% 0.093 47.1)",
-        "tonalRamp": [
-          "#190500",
-          "#3e1c09",
-          "#66361d",
-          "#915435",
-          "#b67859",
-          "#d5a087",
-          "#f1c7b2",
-          "#ffe7d7"
-        ]
-      },
-      "flavour-beef": {
-        "role": "tertiary",
-        "displayName": "Beef Green",
-        "canonical": "oklch(46.9% 0.128 140.5)",
-        "tonalRamp": [
-          "#001000",
-          "#093002",
-          "#1e5214",
-          "#37772b",
-          "#5d9b51",
-          "#8bbe82",
-          "#b6deae",
-          "#daf9d4"
-        ]
-      },
-      "flavour-cheese": {
-        "role": "tertiary",
-        "displayName": "Cheese Orange",
-        "canonical": "oklch(69.3% 0.154 62.6)",
-        "tonalRamp": [
-          "#1e0200",
-          "#461500",
-          "#732e00",
-          "#a14b00",
-          "#c77000",
-          "#e49c58",
-          "#fdc491",
-          "#ffe5be"
-        ]
-      },
-      "flavour-harira": {
-        "role": "tertiary",
-        "displayName": "Harira Brick",
-        "canonical": "oklch(39.5% 0.132 31.1)",
-        "tonalRamp": [
-          "#1f0000",
-          "#481008",
-          "#75281c",
-          "#a44334",
-          "#cb6858",
-          "#e89586",
-          "#ffbeb1",
-          "#ffe0d6"
-        ]
-      },
-      "flavour-vegetable": {
-        "role": "tertiary",
-        "displayName": "Vegetable Leaf",
-        "canonical": "oklch(64.5% 0.150 130.2)",
-        "tonalRamp": [
-          "#031000",
-          "#152f00",
-          "#2c5100",
-          "#477600",
-          "#6b9a2e",
-          "#95bd6c",
-          "#bdde9f",
-          "#dff9c8"
-        ]
-      },
-      "flavour-chicken-vegetable": {
-        "role": "tertiary",
-        "displayName": "Chicken and Vegetable Orange",
-        "canonical": "oklch(57.0% 0.174 37.4)",
-        "tonalRamp": [
-          "#230000",
-          "#500100",
-          "#811600",
-          "#b33100",
-          "#db5c34",
-          "#f68d6e",
-          "#ffb9a0",
-          "#ffddc9"
-        ]
-      },
-      "flavour-garlic-parsley": {
-        "role": "tertiary",
-        "displayName": "Garlic and Parsley Cream",
-        "canonical": "oklch(94.8% 0.024 94.1)",
-        "tonalRamp": [
-          "#0d0b06",
-          "#29261e",
-          "#484539",
-          "#6a6657",
-          "#8e8979",
-          "#b2aea1",
-          "#d4d1c6",
-          "#f1eee6"
-        ]
-      },
-      "flavour-tomato": {
-        "role": "tertiary",
-        "displayName": "Tomato Red",
-        "canonical": "oklch(57.4% 0.206 30.9)",
-        "tonalRamp": [
-          "#270000",
-          "#570000",
-          "#8b0000",
-          "#c00c00",
-          "#e94934",
-          "#ff826d",
-          "#ffb29f",
-          "#ffd7c8"
-        ]
-      },
-      "flavour-saffron": {
-        "role": "tertiary",
-        "displayName": "Saffron Purple",
-        "canonical": "oklch(47.5% 0.135 318.4)",
-        "tonalRamp": [
-          "#15021b",
-          "#381541",
-          "#5e2d6b",
-          "#864997",
-          "#aa6ebc",
-          "#ca99d9",
-          "#e8c1f4",
-          "#ffe2ff"
-        ]
-      },
-      "flavour-smen": {
-        "role": "tertiary",
-        "displayName": "Smen Butter",
-        "canonical": "oklch(89.5% 0.132 95.7)",
-        "tonalRamp": [
-          "#130900",
-          "#332400",
-          "#574300",
-          "#7d6400",
-          "#a18805",
-          "#c2ae5e",
-          "#e1d195",
-          "#fbefc1"
-        ]
       }
     },
     "typographyMeta": {
@@ -424,13 +259,33 @@
         "displayName": "Title",
         "purpose": "Order panel header and sent confirmation."
       },
-      "count": {
-        "displayName": "Count",
-        "purpose": "Box counts in swatch cells."
+      "list-count": {
+        "displayName": "List Count",
+        "purpose": "Bold box count opening each contents item, tabular."
       },
-      "count-wide": {
-        "displayName": "Count Wide",
-        "purpose": "Counts from 720px."
+      "list-count-wide": {
+        "displayName": "List Count Wide",
+        "purpose": "List count from 720px."
+      },
+      "list-item": {
+        "displayName": "List Item",
+        "purpose": "The item after the count, in ink."
+      },
+      "list-item-wide": {
+        "displayName": "List Item Wide",
+        "purpose": "List item from 720px."
+      },
+      "list-unit": {
+        "displayName": "List Unit",
+        "purpose": "Units per box, in soft roast."
+      },
+      "list-flavours": {
+        "displayName": "List Flavours",
+        "purpose": "Flavours joined with \"، \", in deep flap red; soft roast when the pack recedes."
+      },
+      "list-flavours-wide": {
+        "displayName": "List Flavours Wide",
+        "purpose": "List flavours from 720px."
       },
       "action": {
         "displayName": "Action",
@@ -460,9 +315,9 @@
         "displayName": "Label",
         "purpose": "Field labels and legends."
       },
-      "chip": {
-        "displayName": "Chip",
-        "purpose": "Flavour chips, errors, cash-on-delivery line (15px chips from 720px)."
+      "error": {
+        "displayName": "Error",
+        "purpose": "Field error messages in deep red."
       },
       "masthead-latin": {
         "displayName": "Masthead Latin",
@@ -515,7 +370,7 @@
       {
         "name": "recede",
         "value": "0.28s ease-out on opacity, filter, color, background-color, border-color",
-        "purpose": "Chosen column lights, the other fades to print."
+        "purpose": "The chosen pack stays at full strength; the other pack fades its photo and turns its text and list soft roast."
       },
       {
         "name": "control",
@@ -579,12 +434,12 @@
       "css": ":host{--yellow:#f5c92b;--yellow-deep:#e5b51d;--yellow-tint:#fff4c7;--red:#b5130e;--red-deep:#8c0f0b;--ink:#2b1709;--ink-soft:#5a3a1f;--ink-faint:rgb(43 23 9 / 0.32);--line:#a07a52;--paper:#fffef8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:\"Rubik Variable\",\"Segoe UI\",Tahoma,sans-serif;color:var(--ink)} .ds-field{display:grid;gap:6px;padding:16px;background:var(--paper)} .ds-field__label{font-size:15.5px;font-weight:700} .ds-field__input{min-height:52px;padding:12px 14px;border:2px solid var(--ink);border-radius:14px;background:#fff;font:400 16px/1.4 \"Rubik Variable\",sans-serif;color:var(--ink);transition:border-color .15s} .ds-field__input::placeholder{color:#8a6a4a;opacity:1} .ds-field__input:focus-visible{outline:3px solid var(--ink);outline-offset:2px} .ds-field__input[aria-invalid=\"true\"]{border-color:var(--red);background:#fff6f4} .ds-field__alert{display:flex;gap:10px;padding:12px 14px;border:2px solid var(--red);border-radius:14px;background:#fff1ec;color:var(--red-deep);font-size:15px;font-weight:600}"
     },
     {
-      "name": "Flavour Chips",
-      "kind": "chip",
-      "refersTo": "flavour-chip",
-      "description": "Solid carton-colour pills, one colour per flavour; the receded column prints them at a 22% tint.",
-      "html": "<div dir=\"rtl\"><ul class=\"ds-chips\"><li class=\"ds-chip\" style=\"--c:#b5130e;--f:#fff;--l:#b5130e\">دجاج</li><li class=\"ds-chip\" style=\"--c:#733919;--f:#fff;--l:#733919\">خروف</li><li class=\"ds-chip\" style=\"--c:#2b6b1e;--f:#fff;--l:#2b6b1e\">بقر</li><li class=\"ds-chip\" style=\"--c:#de8312;--f:#2b1709;--l:#de8312\">جبن</li><li class=\"ds-chip\" style=\"--c:#f7dc6f;--f:#2b1709;--l:#2b1709\">سمن</li></ul><ul class=\"ds-chips ds-chips--receded\"><li class=\"ds-chip\" style=\"--c:#7e1f12;--f:#fff;--l:#7e1f12\">حريرة</li><li class=\"ds-chip\" style=\"--c:#6e9f2f;--f:#1e2a0c;--l:#6e9f2f\">خضروات</li><li class=\"ds-chip\" style=\"--c:#7b3f8c;--f:#fff;--l:#7b3f8c\">زعفران</li></ul></div>",
-      "css": ":host{--yellow:#f5c92b;--yellow-deep:#e5b51d;--yellow-tint:#fff4c7;--red:#b5130e;--red-deep:#8c0f0b;--ink:#2b1709;--ink-soft:#5a3a1f;--ink-faint:rgb(43 23 9 / 0.32);--line:#a07a52;--paper:#fffef8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:\"Rubik Variable\",\"Segoe UI\",Tahoma,sans-serif;color:var(--ink)} .ds-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:12px;list-style:none;background:var(--yellow)} .ds-chip{padding:3px 11px 5px;border:1.5px solid var(--l);border-radius:999px;background:var(--c);color:var(--f);font:600 14px/1.3 \"Rubik Variable\",sans-serif;white-space:nowrap;transition:background-color .28s var(--ease-out),border-color .28s var(--ease-out),color .28s var(--ease-out)} .ds-chips--receded .ds-chip{border-color:color-mix(in srgb,var(--l) 75%,var(--yellow));background:color-mix(in srgb,var(--c) 22%,var(--yellow));color:var(--ink-soft)}"
+      "name": "Contents List",
+      "kind": "custom",
+      "refersTo": "contents-item",
+      "description": "Plain written contents under each pack: bold count and item, units in soft roast, flavours in deep red, dashed faint rules between items; the receded pack turns soft roast.",
+      "html": "<div class=\"ds-contents\" dir=\"rtl\"><ul class=\"ds-list\"><li class=\"ds-list__item\"><p class=\"ds-list__what\"><b>3</b> علب أكياس</p><p class=\"ds-list__unit\">30 كيس في العلبة</p><p class=\"ds-list__flavours\">دجاج، خروف، بقر</p></li><li class=\"ds-list__item\"><p class=\"ds-list__what\"><b>2</b> علب أكياس</p><p class=\"ds-list__unit\">15 كيس في العلبة</p><p class=\"ds-list__flavours\">جبن، حريرة</p></li></ul><ul class=\"ds-list ds-list--receded\"><li class=\"ds-list__item\"><p class=\"ds-list__what\"><b>2</b> علب مكعبات</p><p class=\"ds-list__unit\">22 مكعب في العلبة</p><p class=\"ds-list__flavours\">بقر، دجاج</p></li><li class=\"ds-list__item\"><p class=\"ds-list__what\"><b>1</b> كيس حريرة</p></li></ul></div>",
+      "css": ":host{--yellow:#f5c92b;--yellow-deep:#e5b51d;--yellow-tint:#fff4c7;--red:#b5130e;--red-deep:#8c0f0b;--ink:#2b1709;--ink-soft:#5a3a1f;--ink-faint:rgb(43 23 9 / 0.32);--line:#a07a52;--paper:#fffef8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:\"Rubik Variable\",\"Segoe UI\",Tahoma,sans-serif;color:var(--ink)} .ds-contents{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start;padding:12px;background:var(--yellow)} .ds-list{display:grid;margin:0;padding:0;list-style:none;color:var(--ink);transition:color .28s var(--ease-out)} .ds-list__item{padding:10px 4px 11px;text-align:center} .ds-list__item+.ds-list__item{border-top:2px dashed var(--ink-faint)} .ds-list p{margin:0} .ds-list__what{font-size:16px;font-weight:700;line-height:1.3} .ds-list__what b{margin-inline-end:2px;font-size:22px;font-weight:800;font-variant-numeric:tabular-nums} .ds-list__unit{font-size:14px;font-weight:500;color:var(--ink-soft)} .ds-list__flavours{margin-top:2px;font-size:15px;font-weight:600;line-height:1.45;color:var(--red-deep);text-wrap:balance} .ds-list--receded,.ds-list--receded .ds-list__flavours{color:var(--ink-soft)}"
     },
     {
       "name": "Radio Seal",
@@ -621,29 +476,24 @@
   ],
   "narrative": {
     "northStar": "The Carton Opened Flat",
-    "overview": "The page is a Magigoût box unfolded onto the table. Packaging yellow is the ground of everything, the box's red top flap carries the masthead, and the white back label becomes the order form. Each flavour keeps the colour of its own carton, so a pack's contents read as a column of colour swatches and two packs compare row by row like two print proofs side by side.\n\nThe system is warm, dense and direct, built for a phone held in one hand. One rounded Arabic sans sets everything from the masthead label to the price numerals, always heavy where it matters (800 for prices, counts and titles). Ink is roast brown, never grey. Surfaces are flat colour with printed details (dashed rules, round radio seals, pill chips) and only soft, low shadows that lift real objects: the packshots, the paper label, the red button. The page is right to left Arabic (`lang=\"ar\" dir=\"rtl\"`) throughout.\n\nThe one moment of motion is the stamp: choosing a pack presses its radio like a carton seal, lights that column's chips at full carton colour, and lets the other column recede to a faded print. Nothing enters on scroll.",
+    "overview": "The page is a Magigoût box unfolded onto the table. Packaging yellow is the ground of everything, the box's red top flap carries the masthead, and the white back label becomes the order form. The two packs stand side by side as cut-out packshots, and a drawn arrow under each points down to that pack's contents, written out as a plain list: how many boxes of what, how many units per box, and which flavours.\n\nThe system is warm, dense and direct, built for a phone held in one hand. One rounded Arabic sans sets everything from the masthead label to the price numerals, always heavy where it matters (800 for prices, counts and titles). Ink is roast brown, never grey. Surfaces are flat colour with printed details (dashed rules, round radio seals) and only soft, low shadows that lift real objects: the packshots, the paper label, the red button. The page is right to left Arabic (`lang=\"ar\" dir=\"rtl\"`) throughout.\n\nThe one moment of motion is the stamp: choosing a pack presses its radio like a carton seal, and the other pack recedes, its photo faded and its list in soft roast. Nothing enters on scroll.",
     "keyCharacteristics": [
       "Carton yellow ground, red flap masthead, white paper label for the form.",
-      "One colour per flavour, taken from the real boxes, as solid pill chips.",
+      "Each pack's contents written as text under a drawn arrow: bold count and item, units, flavours in deep red.",
       "One typeface, Rubik Variable, self-hosted; weight does the hierarchy.",
       "Roast-brown ink at every text and focus level; red is a reserved signal.",
-      "The chosen column is lit, the other recedes as a print tint.",
+      "The chosen pack stays at full strength, the other recedes to soft roast.",
       "One authored motion, the stamp; everything else is short colour and opacity."
     ],
     "rules": [
       {
         "name": "The Reserved Red Rule",
-        "body": "Red marks five things only: the masthead flap, prices on the paper label, the اطلب الآن button, the selected radio stamp, and errors. Headers are ink on paper over an ink rule. Red never marks focus.",
+        "body": "Red marks six things only: the masthead flap, prices on the paper label, the flavour line in the contents lists (deep red, text weight), the اطلب الآن button, the selected radio stamp, and errors. Headers are ink on paper over an ink rule. Red never marks focus.",
         "section": "colors"
       },
       {
         "name": "The Roast Ink Rule",
         "body": "Text, rules and focus are roast brown at three strengths (ink, soft, faint). No neutral grey enters the page.",
-        "section": "colors"
-      },
-      {
-        "name": "The Print Tint Rule",
-        "body": "A receded chip is `color-mix(in srgb, <chip colour> 22%, carton-yellow)` with a border at 75% chip colour and soft-roast text. 22% is a ceiling set by contrast: harira at 22% is the floor case at about 4.54:1 against 14px soft-roast labels. A stronger tint requires a darker label.",
         "section": "colors"
       },
       {
@@ -653,7 +503,7 @@
       },
       {
         "name": "The Heavy Number Rule",
-        "body": "Prices and counts are 800 with tabular numerals; their units are smaller and lighter beside them.",
+        "body": "Prices and counts are 800 with tabular numerals; their units and items are smaller and lighter beside them.",
         "section": "typography"
       },
       {
@@ -664,22 +514,22 @@
     ],
     "dos": [
       "**Do** keep carton yellow as the page ground and the paper label as the only white surface.",
-      "**Do** give every flavour its own carton colour and a text colour that clears 4.5:1; keep the colours in `src/data/flavours.js`.",
-      "**Do** recede the unchosen option as a print: opacity .62 and saturate .25 on photos, soft-roast text, chips at 22% tint with a 75% border.",
+      "**Do** write each pack's contents as text under its own drawn arrow: bold count and item in ink, units in soft roast, flavours in deep red joined with \"، \".",
+      "**Do** recede the unchosen pack: opacity .62 and saturate .25 on its photo, soft-roast text on its name, price and whole list.",
       "**Do** keep focus rings roast ink (3px, 3px offset; 2px offset on fields).",
       "**Do** set prices and counts at 800 with tabular numerals, units smaller beside them.",
       "**Do** keep the stamp the one authored motion: transform only, from a visible state, on `cubic-bezier(0.16, 1, 0.3, 1)`; other changes are 0.15 to 0.36s colour, opacity and position transitions, and reduced motion collapses them all.",
       "**Do** write Arabic right to left, with phone numbers isolated (`bdi`, `dir=\"ltr\"` inputs aligned right)."
     ],
     "donts": [
-      "**Don't** use red for headers, focus, decoration or anything outside the five reserved uses.",
+      "**Don't** use red for headers, focus, decoration or anything outside the six reserved uses.",
       "**Don't** use neutral grey for text, borders or shadows; use the roast-ink strengths.",
-      "**Don't** raise the receded chip tint above 22% without darkening its label.",
       "**Don't** use roast-line for text; it is an edge colour at about 3.9:1.",
       "**Don't** use faint roast on the paper label; it belongs to yellow surfaces.",
       "**Don't** add a second typeface or a system display face.",
       "**Don't** add scroll-triggered entrances, timers, counters or urgency devices.",
-      "**Don't** use white product cards or a grey page; the packs sit directly on yellow."
+      "**Don't** use white product cards or a grey page; the packs sit directly on yellow.",
+      "**Don't** point arrows at the photo's baked-in captions; they lead to the written list."
     ]
   }
 }

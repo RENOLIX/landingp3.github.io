@@ -1,12 +1,8 @@
 import { PACKS, ROWS, formatPrice } from '../data/packs.js'
-import Chip from './Chip.jsx'
 import { Check, DrawnArrow } from './icons.jsx'
 
 const base = import.meta.env.BASE_URL
 
-const COUNT_WORD = { sachets30: 'علب', sachets15: 'علب', tubs: 'علب', tablets: 'طابلات', harira: 'كيس' }
-
-const totalOf = (pack) => Object.values(pack.contents).reduce((n, c) => n + c.count, 0)
 
 export default function PackPicker({ choice, onChoose }) {
   return (
@@ -58,49 +54,24 @@ export default function PackPicker({ choice, onChoose }) {
         <DrawnArrow flip />
       </div>
 
-      <div className="contents" aria-label="شنو كاين في كل تشكيلة">
-        {ROWS.map((row) => (
-          <div className="row" role="group" aria-label={row.unit ? `${row.item}، ${row.unit}` : row.item} key={row.key}>
-            <p className="row__head">
-              <span>{row.item}</span>
-              {row.unit && <span className="row__unit">{row.unit}</span>}
-            </p>
-            {PACKS.map((p) => {
+      <div className="contents">
+        {PACKS.map((p) => (
+          <ul className="list" data-pack={p.id} aria-label={`شنو كاين في ${p.name}`} key={p.id}>
+            {ROWS.filter((row) => p.contents[row.key]).map((row) => {
               const c = p.contents[row.key]
-              return c ? (
-                <div className="cell" data-pack={p.id} key={p.id}>
-                  <p className="cell__count">
-                    <b>{c.count}</b> {COUNT_WORD[row.key]}
-                    <span className="sr-only"> في {p.name}</span>
+              const flavours = c.flavours.join('، ')
+              return (
+                <li className="list__item" key={row.key}>
+                  <p className="list__what">
+                    <b>{c.count}</b> {row.item}
                   </p>
-                  <ul className="chips" aria-label="الأذواق">
-                    {c.flavours.map((f) => (
-                      <Chip key={f} name={f} />
-                    ))}
-                  </ul>
-                </div>
-              ) : (
-                <div className="cell cell--empty" data-pack={p.id} key={p.id}>
-                  <span>ما كاينش</span>
-                  <span className="sr-only"> في {p.name}</span>
-                </div>
+                  {row.unit && <p className="list__unit">{row.unit}</p>}
+                  {flavours !== 'حريرة' || row.key !== 'harira' ? <p className="list__flavours">{flavours}</p> : null}
+                </li>
               )
             })}
-          </div>
+          </ul>
         ))}
-        <div className="row row--total" role="group" aria-label="في المجموع">
-          <p className="row__head">
-            <span>في المجموع</span>
-          </p>
-          {PACKS.map((p) => (
-            <div className="cell cell--total" data-pack={p.id} key={p.id}>
-              <p className="cell__count">
-                <b>{totalOf(p)}</b> {totalOf(p) <= 10 ? 'منتوجات' : 'منتوج'}
-              </p>
-              <p className="cell__price">{formatPrice(p.price)}</p>
-            </div>
-          ))}
-        </div>
       </div>
     </section>
   )

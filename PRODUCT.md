@@ -1,0 +1,58 @@
+# Product
+
+<!-- impeccable:product-schema 1 -->
+
+## Platform
+
+web
+
+## Stack
+
+React + Vite (user's choice, 2026-12-21). Published on GitHub Pages from the repository RENOLIX/landingp3.github.io through a GitHub Actions workflow, like the user's other React sites (yayou.github.io).
+
+## Users
+
+Algerian home cooks, usually the person who shops and cooks for the family, who follow Magigoût on Instagram (@magigoutalgerie) or reach the page from its posts and ads. Almost always on a phone. They compare the two assortments, pick one and order for cash on delivery.
+
+## Product Purpose
+
+A one-page order page for two Magigoût assortments (التشكيلات): choose a pack, fill in the Arabic order form, receive the pack at home and pay on delivery. Success = completed order forms.
+
+## Positioning
+
+Magigoût (ماجيقو) is an Algerian seasoning brand: bouillon powder in sachets (chicken, lamb, beef, cheese, vegetables, chicken and vegetables), bouillon cubes in tubs and tablets (beef, chicken, harira, garlic and parsley, tomato, saffron, smen) and harira soup sachets. The assortments bundle several boxes and flavours at one fixed price, sold directly by the brand with delivery to the door.
+
+## Operating Context
+
+- Before this page, the brand took assortment orders on WhatsApp with home delivery ("توصلكم حق للدار").
+- Cash on delivery, confirmed by the user (2026-12-21). Delivery fees are not published; they are confirmed by phone.
+- Wilaya list: the 58 wilayas, as on the user's other Algerian landing pages.
+
+## Capabilities and Constraints
+
+- Two packs at fixed prices:
+  - التشكيلة الأولى, 1000 DA: 3 boxes of Magigoût sachets (30 sachets per box) in chicken, lamb and beef; 2 boxes of sachets (15 sachets per box) in cheese and harira.
+  - التشكيلة الثانية, 1500 DA: 2 boxes of sachets (30 per box) in chicken and lamb; 3 boxes of sachets (15 per box) in cheese, vegetables, chicken and vegetables; 2 tubs of cubes (22 cubes per tub) in beef and chicken; 6 tablets of cubes in harira, garlic and parsley, tomato, saffron, smen and chicken; 1 Magigoût harira sachet.
+- Page structure pinned by the client's sketch (2026-12-21): a header (title, round mark at the top right), the two packs side by side (cut-out product photo, radio choice, price, contents list), then the order form (pack choice, name, phone, wilaya, address) and a "Commander" button.
+- Form and page copy in Arabic, right to left.
+- Order destination undecided ("on verra après", 2026-12-21). Until one is configured, the form must never tell a visitor that the order was sent.
+
+## Brand Commitments
+
+- Name: Magigoût, written ماجيقو in Arabic.
+- Slogan used by the brand: "ماجيقو.. سر بنة زمان".
+- Packaging: one colour per flavour (chicken red and yellow, lamb brown, beef green, cheese orange, harira red), red Magigoût script wordmark, round red logo.
+- Voice: Algerian Darija, warm and direct ("واش هي التشكيلة لي عجبتكم؟").
+
+## Evidence on Hand
+
+- Two Instagram slides from @magigoutalgerie (التشكيلة الأولى and التشكيلة الثانية) with prices and contents; the product photos on the page are cut out from these screenshots, so they are about 900 px wide at best.
+- The client's hand-drawn sketch of the page.
+- Absent, never to be invented: logo file, high-resolution product photos, reviews or testimonials, order counts, delivery fee table, stock or deadline claims.
+
+## Product Principles
+
+- The pack choice is the decision: both packs comparable at a glance, every box and flavour spelled out.
+- The order stays one thumb movement away on a phone.
+- An order is reported as sent only when a configured destination received it.
+- Prices are unambiguous at every mention: 1000 دج and 1500 دج.

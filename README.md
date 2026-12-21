@@ -1,0 +1,39 @@
+# Landing Magigoût · التشكيلات
+
+Page de commande en arabe pour les deux packs Magigoût :
+
+- **التشكيلة الأولى · 1000 دج** : 3 boîtes de 30 sachets (poulet, mouton, bœuf) et 2 boîtes de 15 sachets (fromage, harira).
+- **التشكيلة الثانية · 1500 دج** : 2 boîtes de 30 sachets (poulet, mouton), 3 boîtes de 15 sachets (fromage, légumes, poulet-légumes), 2 pots de 22 cubes (bœuf, poulet), 6 tablettes de cubes (harira, ail-persil, tomate, safran, smen, poulet) et 1 sachet de harira.
+
+Le visiteur choisit son pack, remplit le formulaire (nom, téléphone, wilaya, adresse) et paie à la livraison.
+
+En ligne : https://renolix.github.io/landingp3.github.io/
+
+## Recevoir les commandes
+
+Tout se règle dans [`public/config.js`](public/config.js), sans toucher au code React. Tant que les trois champs sont vides, le formulaire n'envoie rien et prévient le visiteur que la commande n'est pas partie.
+
+| Option | Ce qu'il faut mettre | Résultat |
+|---|---|---|
+| Google Sheets | `googleSheetUrl` : l'URL `/exec` du script [`tools/google-apps-script.gs`](tools/google-apps-script.gs) (les étapes sont en haut du fichier) | une ligne par commande dans l'onglet « Commandes » |
+| E-mail | `web3formsAccessKey` : une clé gratuite de https://web3forms.com | un e-mail par commande |
+| WhatsApp | `whatsappNumber` : le numéro au format international, chiffres seulement (ex. `213550000000`) | après validation, un bouton ouvre WhatsApp avec la commande pré-remplie ; le client doit appuyer sur « envoyer » |
+
+On peut en remplir plusieurs : la commande part partout où c'est configuré.
+
+## Travailler en local
+
+```bash
+npm install
+npm run dev
+```
+
+`npm run build` produit le site dans `dist/`.
+
+## Mise en ligne
+
+Chaque push sur `main` relance le workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), qui construit la page et la publie sur GitHub Pages.
+
+## Images
+
+`public/packs/pack-1.webp` et `pack-2.webp` sont les produits détourés à partir des visuels Instagram de @magigoutalgerie (fond bois, flèches, textes et icône Instagram retirés). Pour une meilleure netteté, remplace-les par des photos produit en haute définition sur fond transparent, avec les mêmes noms de fichiers. Les fichiers `.webp.json` placés à côté notent l'origine de chaque image : mets-les à jour si tu changes les photos.

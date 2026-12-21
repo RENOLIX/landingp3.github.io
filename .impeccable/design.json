@@ -1,0 +1,697 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-21T17:58:10.339Z",
+  "title": "Design System: Magigoût",
+  "extensions": {
+    "colorMeta": {
+      "carton-yellow": {
+        "role": "primary",
+        "displayName": "Carton Yellow",
+        "canonical": "oklch(85.0% 0.164 91.7)",
+        "tonalRamp": [
+          "#170700",
+          "#392100",
+          "#603e00",
+          "#885f00",
+          "#ac8300",
+          "#cbab40",
+          "#e9cf84",
+          "#ffeeb5"
+        ]
+      },
+      "carton-yellow-deep": {
+        "role": "primary",
+        "displayName": "Deep Carton Yellow",
+        "canonical": "oklch(79.4% 0.157 88.5)",
+        "tonalRamp": [
+          "#170700",
+          "#3a2000",
+          "#623d00",
+          "#8a5d00",
+          "#af8200",
+          "#cea948",
+          "#eace88",
+          "#ffedb7"
+        ]
+      },
+      "yellow-tint": {
+        "role": "neutral",
+        "displayName": "Yellow Tint",
+        "canonical": "oklch(96.5% 0.059 95.9)",
+        "tonalRamp": [
+          "#0f0b01",
+          "#2c260f",
+          "#4d4525",
+          "#70663e",
+          "#938961",
+          "#b6ae8d",
+          "#d8d1b7",
+          "#f4efdb"
+        ]
+      },
+      "flap-red": {
+        "role": "secondary",
+        "displayName": "Flap Red",
+        "canonical": "oklch(49.2% 0.193 29.0)",
+        "tonalRamp": [
+          "#260000",
+          "#540000",
+          "#870000",
+          "#bb1d16",
+          "#e44f41",
+          "#ff8675",
+          "#ffb4a5",
+          "#ffd9cd"
+        ]
+      },
+      "flap-red-deep": {
+        "role": "secondary",
+        "displayName": "Deep Flap Red",
+        "canonical": "oklch(40.9% 0.158 28.8)",
+        "tonalRamp": [
+          "#220000",
+          "#4d0504",
+          "#7d1c15",
+          "#ae362c",
+          "#d65f51",
+          "#f28f81",
+          "#ffbaad",
+          "#ffddd3"
+        ]
+      },
+      "roast-ink": {
+        "role": "neutral",
+        "displayName": "Roast Ink",
+        "canonical": "oklch(22.9% 0.040 54.3)",
+        "tonalRamp": [
+          "#110905",
+          "#31231a",
+          "#544034",
+          "#796050",
+          "#9d8373",
+          "#bfa99c",
+          "#decdc2",
+          "#f9ece3"
+        ]
+      },
+      "roast-ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Roast",
+        "canonical": "oklch(38.0% 0.061 59.6)",
+        "tonalRamp": [
+          "#140802",
+          "#352212",
+          "#593e28",
+          "#805e42",
+          "#a48165",
+          "#c5a790",
+          "#e4ccba",
+          "#fdebdc"
+        ]
+      },
+      "roast-ink-faint": {
+        "role": "neutral",
+        "displayName": "Faint Roast",
+        "canonical": "rgb(43 23 9 / 0.32)",
+        "tonalRamp": [
+          "#110905",
+          "#31231a",
+          "#544034",
+          "#796050",
+          "#9d8373",
+          "#bfa99c",
+          "#decdc2",
+          "#f9ece3"
+        ]
+      },
+      "roast-line": {
+        "role": "neutral",
+        "displayName": "Roast Line",
+        "canonical": "oklch(60.7% 0.073 67.2)",
+        "tonalRamp": [
+          "#140800",
+          "#36210a",
+          "#5b3e1e",
+          "#825e36",
+          "#a6815a",
+          "#c7a888",
+          "#e5ccb3",
+          "#feebd7"
+        ]
+      },
+      "label-paper": {
+        "role": "neutral",
+        "displayName": "Label Paper",
+        "canonical": "oklch(99.6% 0.008 98.9)",
+        "tonalRamp": [
+          "#0b0b09",
+          "#272624",
+          "#464541",
+          "#676661",
+          "#8a8984",
+          "#afaeaa",
+          "#d2d1cd",
+          "#efeeec"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262626",
+          "#454545",
+          "#666666",
+          "#898989",
+          "#aeaeae",
+          "#d1d1d1",
+          "#eeeeee"
+        ]
+      },
+      "placeholder": {
+        "role": "neutral",
+        "displayName": "Roast Placeholder",
+        "canonical": "oklch(54.8% 0.062 66.0)",
+        "tonalRamp": [
+          "#130801",
+          "#342210",
+          "#583f26",
+          "#7e5f3f",
+          "#a28263",
+          "#c4a88e",
+          "#e2cdb8",
+          "#fcebdb"
+        ]
+      },
+      "error-field": {
+        "role": "neutral",
+        "displayName": "Error Field Blush",
+        "canonical": "oklch(98.0% 0.010 32.5)",
+        "tonalRamp": [
+          "#0d0a0a",
+          "#2a2524",
+          "#494342",
+          "#6c6462",
+          "#8f8785",
+          "#b3acab",
+          "#d5d0ce",
+          "#f1edec"
+        ]
+      },
+      "alert-fill": {
+        "role": "neutral",
+        "displayName": "Alert Blush",
+        "canonical": "oklch(96.8% 0.017 40.8)",
+        "tonalRamp": [
+          "#0e0a09",
+          "#2b2522",
+          "#4c433f",
+          "#6f635f",
+          "#928682",
+          "#b6aba8",
+          "#d7cfcc",
+          "#f3edeb"
+        ]
+      },
+      "whatsapp": {
+        "role": "utility",
+        "displayName": "WhatsApp Green",
+        "canonical": "oklch(46.8% 0.113 149.3)",
+        "tonalRamp": [
+          "#001101",
+          "#023011",
+          "#155227",
+          "#2d7741",
+          "#559b64",
+          "#86be90",
+          "#b3deb9",
+          "#d7f9dc"
+        ]
+      },
+      "flavour-chicken": {
+        "role": "tertiary",
+        "displayName": "Chicken Red",
+        "canonical": "oklch(49.2% 0.193 29.0)",
+        "tonalRamp": [
+          "#260000",
+          "#540000",
+          "#870000",
+          "#bb1d16",
+          "#e44f41",
+          "#ff8675",
+          "#ffb4a5",
+          "#ffd9cd"
+        ]
+      },
+      "flavour-lamb": {
+        "role": "tertiary",
+        "displayName": "Lamb Brown",
+        "canonical": "oklch(41.4% 0.093 47.1)",
+        "tonalRamp": [
+          "#190500",
+          "#3e1c09",
+          "#66361d",
+          "#915435",
+          "#b67859",
+          "#d5a087",
+          "#f1c7b2",
+          "#ffe7d7"
+        ]
+      },
+      "flavour-beef": {
+        "role": "tertiary",
+        "displayName": "Beef Green",
+        "canonical": "oklch(46.9% 0.128 140.5)",
+        "tonalRamp": [
+          "#001000",
+          "#093002",
+          "#1e5214",
+          "#37772b",
+          "#5d9b51",
+          "#8bbe82",
+          "#b6deae",
+          "#daf9d4"
+        ]
+      },
+      "flavour-cheese": {
+        "role": "tertiary",
+        "displayName": "Cheese Orange",
+        "canonical": "oklch(69.3% 0.154 62.6)",
+        "tonalRamp": [
+          "#1e0200",
+          "#461500",
+          "#732e00",
+          "#a14b00",
+          "#c77000",
+          "#e49c58",
+          "#fdc491",
+          "#ffe5be"
+        ]
+      },
+      "flavour-harira": {
+        "role": "tertiary",
+        "displayName": "Harira Brick",
+        "canonical": "oklch(39.5% 0.132 31.1)",
+        "tonalRamp": [
+          "#1f0000",
+          "#481008",
+          "#75281c",
+          "#a44334",
+          "#cb6858",
+          "#e89586",
+          "#ffbeb1",
+          "#ffe0d6"
+        ]
+      },
+      "flavour-vegetable": {
+        "role": "tertiary",
+        "displayName": "Vegetable Leaf",
+        "canonical": "oklch(64.5% 0.150 130.2)",
+        "tonalRamp": [
+          "#031000",
+          "#152f00",
+          "#2c5100",
+          "#477600",
+          "#6b9a2e",
+          "#95bd6c",
+          "#bdde9f",
+          "#dff9c8"
+        ]
+      },
+      "flavour-chicken-vegetable": {
+        "role": "tertiary",
+        "displayName": "Chicken and Vegetable Orange",
+        "canonical": "oklch(57.0% 0.174 37.4)",
+        "tonalRamp": [
+          "#230000",
+          "#500100",
+          "#811600",
+          "#b33100",
+          "#db5c34",
+          "#f68d6e",
+          "#ffb9a0",
+          "#ffddc9"
+        ]
+      },
+      "flavour-garlic-parsley": {
+        "role": "tertiary",
+        "displayName": "Garlic and Parsley Cream",
+        "canonical": "oklch(94.8% 0.024 94.1)",
+        "tonalRamp": [
+          "#0d0b06",
+          "#29261e",
+          "#484539",
+          "#6a6657",
+          "#8e8979",
+          "#b2aea1",
+          "#d4d1c6",
+          "#f1eee6"
+        ]
+      },
+      "flavour-tomato": {
+        "role": "tertiary",
+        "displayName": "Tomato Red",
+        "canonical": "oklch(57.4% 0.206 30.9)",
+        "tonalRamp": [
+          "#270000",
+          "#570000",
+          "#8b0000",
+          "#c00c00",
+          "#e94934",
+          "#ff826d",
+          "#ffb29f",
+          "#ffd7c8"
+        ]
+      },
+      "flavour-saffron": {
+        "role": "tertiary",
+        "displayName": "Saffron Purple",
+        "canonical": "oklch(47.5% 0.135 318.4)",
+        "tonalRamp": [
+          "#15021b",
+          "#381541",
+          "#5e2d6b",
+          "#864997",
+          "#aa6ebc",
+          "#ca99d9",
+          "#e8c1f4",
+          "#ffe2ff"
+        ]
+      },
+      "flavour-smen": {
+        "role": "tertiary",
+        "displayName": "Smen Butter",
+        "canonical": "oklch(89.5% 0.132 95.7)",
+        "tonalRamp": [
+          "#130900",
+          "#332400",
+          "#574300",
+          "#7d6400",
+          "#a18805",
+          "#c2ae5e",
+          "#e1d195",
+          "#fbefc1"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Pack prices only, tabular, with a smaller دج unit."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "The single page heading."
+      },
+      "display-unit": {
+        "displayName": "Display Unit",
+        "purpose": "The دج suffix beside a display price."
+      },
+      "masthead": {
+        "displayName": "Masthead",
+        "purpose": "Set-text name on the flap label."
+      },
+      "masthead-wide": {
+        "displayName": "Masthead Wide",
+        "purpose": "Masthead from 720px."
+      },
+      "slogan": {
+        "displayName": "Slogan",
+        "purpose": "Footer slogan in deep red."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Order panel header and sent confirmation."
+      },
+      "count": {
+        "displayName": "Count",
+        "purpose": "Box counts in swatch cells."
+      },
+      "count-wide": {
+        "displayName": "Count Wide",
+        "purpose": "Counts from 720px."
+      },
+      "action": {
+        "displayName": "Action",
+        "purpose": "Order and WhatsApp button labels."
+      },
+      "action-compact": {
+        "displayName": "Action Compact",
+        "purpose": "Sticky bar button and ghost button."
+      },
+      "sticky-price": {
+        "displayName": "Sticky Price",
+        "purpose": "Chosen pack price in yellow on the sticky bar."
+      },
+      "pack-name": {
+        "displayName": "Pack Name",
+        "purpose": "Name beside each pack radio seal."
+      },
+      "pack-name-wide": {
+        "displayName": "Pack Name Wide",
+        "purpose": "Pack name from 720px."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text and field values; 16px so phones never zoom."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels and legends."
+      },
+      "chip": {
+        "displayName": "Chip",
+        "purpose": "Flavour chips, errors, cash-on-delivery line (15px chips from 720px)."
+      },
+      "seal": {
+        "displayName": "Seal",
+        "purpose": "Small line of the cash-on-delivery seal."
+      },
+      "seal-wide": {
+        "displayName": "Seal Wide",
+        "purpose": "Seal small line from 720px."
+      },
+      "seal-big": {
+        "displayName": "Seal Big",
+        "purpose": "First word of the seal."
+      },
+      "seal-big-wide": {
+        "displayName": "Seal Big Wide",
+        "purpose": "Seal first word from 720px."
+      }
+    },
+    "shadows": [
+      {
+        "name": "flap-fold",
+        "value": "0 8px 16px -10px rgb(74 8 4 / 0.6)",
+        "purpose": "Under the masthead flap."
+      },
+      {
+        "name": "packshot",
+        "value": "drop-shadow(0 8px 9px rgb(90 50 0 / 0.3))",
+        "purpose": "Filter under cut-out packs; alpha 0.16 when receded."
+      },
+      {
+        "name": "paper-label",
+        "value": "0 22px 40px -26px rgb(74 40 0 / 0.8)",
+        "purpose": "Under the order panel."
+      },
+      {
+        "name": "red-button",
+        "value": "0 12px 20px -12px rgb(140 15 11 / 0.9)",
+        "purpose": "Under the full-width order button."
+      },
+      {
+        "name": "sticky-bar",
+        "value": "0 16px 30px -14px rgb(43 23 9 / 0.85)",
+        "purpose": "Under the sticky order bar."
+      },
+      {
+        "name": "masthead-label",
+        "value": "inset 0 0 0 2px #b5130e, 0 0 0 3px #fff, 0 6px 12px -6px rgb(74 8 4 / 0.7)",
+        "purpose": "Red-in-white ring of the flap label."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Exponential ease-out for the stamp, recede and sticky bar."
+      },
+      {
+        "name": "stamp",
+        "value": "@keyframes stamp { from { transform: scale(1.6) rotate(-16deg) } to { transform: none } } 0.34s ease-out (0.42s on the sent stamp)",
+        "purpose": "The one authored motion: transform only, from a visible state."
+      },
+      {
+        "name": "recede",
+        "value": "0.28s ease-out on opacity, filter, color, background-color, border-color",
+        "purpose": "Chosen column lights, the other fades to print."
+      },
+      {
+        "name": "control",
+        "value": "0.15s to 0.2s on border-color and background-color",
+        "purpose": "Fields, options and radios."
+      },
+      {
+        "name": "button",
+        "value": "0.18s background-color and transform",
+        "purpose": "Hover deepen and active press."
+      },
+      {
+        "name": "sticky-slide",
+        "value": "0.36s transform ease-out with delayed visibility",
+        "purpose": "Sticky bar in and out."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation and transition durations 0.01ms",
+        "purpose": "prefers-reduced-motion: reduce collapses all motion; smooth scroll only with no-preference."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "720px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Order Button",
+      "kind": "button",
+      "refersTo": "button-order",
+      "description": "The full-width red اطلب الآن button with its price pill; the only red action.",
+      "html": "<button class=\"ds-btn-order\" dir=\"rtl\">اطلب الآن <span class=\"ds-btn-order__price\">1000 دج</span></button>",
+      "css": ":host{--yellow:#f5c92b;--yellow-deep:#e5b51d;--yellow-tint:#fff4c7;--red:#b5130e;--red-deep:#8c0f0b;--ink:#2b1709;--ink-soft:#5a3a1f;--ink-faint:rgb(43 23 9 / 0.32);--line:#a07a52;--paper:#fffef8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:\"Rubik Variable\",\"Segoe UI\",Tahoma,sans-serif;color:var(--ink)} .ds-btn-order{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:58px;padding:0 22px;border:0;border-radius:16px;background:var(--red);color:#fff;font:800 20px/1 \"Rubik Variable\",\"Segoe UI\",sans-serif;box-shadow:0 12px 20px -12px rgb(140 15 11 / 0.9);cursor:pointer;transition:background-color .18s,transform .18s var(--ease-out)} .ds-btn-order:hover{background:var(--red-deep)} .ds-btn-order:active{transform:translateY(1px) scale(.99)} .ds-btn-order:focus-visible{outline:3px solid var(--ink);outline-offset:3px} .ds-btn-order__price{padding:2px 10px 4px;border-radius:999px;background:rgb(255 255 255 / .18);font-size:16px;font-weight:700}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary action after a send: ink outline on paper.",
+      "html": "<button class=\"ds-btn-ghost\" dir=\"rtl\">راسلنا على واتساب</button>",
+      "css": ":host{--yellow:#f5c92b;--yellow-deep:#e5b51d;--yellow-tint:#fff4c7;--red:#b5130e;--red-deep:#8c0f0b;--ink:#2b1709;--ink-soft:#5a3a1f;--ink-faint:rgb(43 23 9 / 0.32);--line:#a07a52;--paper:#fffef8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:\"Rubik Variable\",\"Segoe UI\",Tahoma,sans-serif;color:var(--ink)} .ds-btn-ghost{width:100%;min-height:50px;padding:0 22px;border:2px solid var(--ink);border-radius:16px;background:transparent;color:var(--ink);font:800 17px/1 \"Rubik Variable\",sans-serif;cursor:pointer;transition:background-color .18s} .ds-btn-ghost:hover{background:var(--yellow-tint)} .ds-btn-ghost:focus-visible{outline:3px solid var(--ink);outline-offset:3px}"
+    },
+    {
+      "name": "WhatsApp Button",
+      "kind": "button",
+      "refersTo": "button-whatsapp",
+      "description": "Full-width green hand-off button, only for the WhatsApp send step.",
+      "html": "<a class=\"ds-btn-wa\" dir=\"rtl\" href=\"#\">ابعث الطلب في واتساب</a>",
+      "css": ":host{--yellow:#f5c92b;--yellow-deep:#e5b51d;--yellow-tint:#fff4c7;--red:#b5130e;--red-deep:#8c0f0b;--ink:#2b1709;--ink-soft:#5a3a1f;--ink-faint:rgb(43 23 9 / 0.32);--line:#a07a52;--paper:#fffef8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:\"Rubik Variable\",\"Segoe UI\",Tahoma,sans-serif;color:var(--ink)} .ds-btn-wa{display:inline-flex;align-items:center;justify-content:center;width:100%;min-height:58px;padding:0 22px;border-radius:16px;background:#1f6b35;color:#fff;font:800 20px/1 \"Rubik Variable\",sans-serif;text-decoration:none;transition:transform .18s var(--ease-out)} .ds-btn-wa:active{transform:translateY(1px) scale(.99)} .ds-btn-wa:focus-visible{outline:3px solid var(--ink);outline-offset:3px}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Ink-bordered white field on the paper label, 16px text, ink focus ring, red error state.",
+      "html": "<div class=\"ds-field\" dir=\"rtl\"><label class=\"ds-field__label\" for=\"ds-n\">الاسم واللقب</label><input id=\"ds-n\" class=\"ds-field__input\" placeholder=\"الاسم الكامل\"><input class=\"ds-field__input\" aria-invalid=\"true\" value=\"05\"><p class=\"ds-field__alert\">ما قدرناش نبعثو الطلب.</p></div>",
+      "css": ":host{--yellow:#f5c92b;--yellow-deep:#e5b51d;--yellow-tint:#fff4c7;--red:#b5130e;--red-deep:#8c0f0b;--ink:#2b1709;--ink-soft:#5a3a1f;--ink-faint:rgb(43 23 9 / 0.32);--line:#a07a52;--paper:#fffef8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:\"Rubik Variable\",\"Segoe UI\",Tahoma,sans-serif;color:var(--ink)} .ds-field{display:grid;gap:6px;padding:16px;background:var(--paper)} .ds-field__label{font-size:15.5px;font-weight:700} .ds-field__input{min-height:52px;padding:12px 14px;border:2px solid var(--ink);border-radius:14px;background:#fff;font:400 16px/1.4 \"Rubik Variable\",sans-serif;color:var(--ink);transition:border-color .15s} .ds-field__input::placeholder{color:#8a6a4a;opacity:1} .ds-field__input:focus-visible{outline:3px solid var(--ink);outline-offset:2px} .ds-field__input[aria-invalid=\"true\"]{border-color:var(--red);background:#fff6f4} .ds-field__alert{display:flex;gap:10px;padding:12px 14px;border:2px solid var(--red);border-radius:14px;background:#fff1ec;color:var(--red-deep);font-size:15px;font-weight:600}"
+    },
+    {
+      "name": "Flavour Chips",
+      "kind": "chip",
+      "refersTo": "flavour-chip",
+      "description": "Solid carton-colour pills, one colour per flavour; the receded column prints them at a 22% tint.",
+      "html": "<div dir=\"rtl\"><ul class=\"ds-chips\"><li class=\"ds-chip\" style=\"--c:#b5130e;--f:#fff;--l:#b5130e\">دجاج</li><li class=\"ds-chip\" style=\"--c:#733919;--f:#fff;--l:#733919\">خروف</li><li class=\"ds-chip\" style=\"--c:#2b6b1e;--f:#fff;--l:#2b6b1e\">بقر</li><li class=\"ds-chip\" style=\"--c:#de8312;--f:#2b1709;--l:#de8312\">جبن</li><li class=\"ds-chip\" style=\"--c:#f7dc6f;--f:#2b1709;--l:#2b1709\">سمن</li></ul><ul class=\"ds-chips ds-chips--receded\"><li class=\"ds-chip\" style=\"--c:#7e1f12;--f:#fff;--l:#7e1f12\">حريرة</li><li class=\"ds-chip\" style=\"--c:#6e9f2f;--f:#1e2a0c;--l:#6e9f2f\">خضروات</li><li class=\"ds-chip\" style=\"--c:#7b3f8c;--f:#fff;--l:#7b3f8c\">زعفران</li></ul></div>",
+      "css": ":host{--yellow:#f5c92b;--yellow-deep:#e5b51d;--yellow-tint:#fff4c7;--red:#b5130e;--red-deep:#8c0f0b;--ink:#2b1709;--ink-soft:#5a3a1f;--ink-faint:rgb(43 23 9 / 0.32);--line:#a07a52;--paper:#fffef8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:\"Rubik Variable\",\"Segoe UI\",Tahoma,sans-serif;color:var(--ink)} .ds-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:12px;list-style:none;background:var(--yellow)} .ds-chip{padding:3px 11px 5px;border:1.5px solid var(--l);border-radius:999px;background:var(--c);color:var(--f);font:600 14px/1.3 \"Rubik Variable\",sans-serif;white-space:nowrap;transition:background-color .28s var(--ease-out),border-color .28s var(--ease-out),color .28s var(--ease-out)} .ds-chips--receded .ds-chip{border-color:color-mix(in srgb,var(--l) 75%,var(--yellow));background:color-mix(in srgb,var(--c) 22%,var(--yellow));color:var(--ink-soft)}"
+    },
+    {
+      "name": "Radio Seal",
+      "kind": "custom",
+      "refersTo": "radio-seal",
+      "description": "The signature control: an ink ring that stamps red with a white check when chosen.",
+      "html": "<div class=\"ds-seals\"><span class=\"ds-seal\"></span><span class=\"ds-seal ds-seal--on\"><svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" aria-hidden=\"true\"><path d=\"M5.5 12.5l4.2 4.2 8.8-9.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span></div>",
+      "css": ":host{--yellow:#f5c92b;--yellow-deep:#e5b51d;--yellow-tint:#fff4c7;--red:#b5130e;--red-deep:#8c0f0b;--ink:#2b1709;--ink-soft:#5a3a1f;--ink-faint:rgb(43 23 9 / 0.32);--line:#a07a52;--paper:#fffef8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:\"Rubik Variable\",\"Segoe UI\",Tahoma,sans-serif;color:var(--ink)} .ds-seals{display:flex;gap:16px;padding:16px;background:var(--yellow)} .ds-seal{width:26px;height:26px;display:grid;place-items:center;border:2.5px solid var(--ink);border-radius:50%;background:var(--paper);color:#fff;transition:background-color .2s,border-color .2s} .ds-seal--on{background:var(--red);border-color:var(--red-deep)} .ds-seal--on svg{animation:ds-stamp .34s var(--ease-out)} @keyframes ds-stamp{from{transform:scale(1.6) rotate(-16deg)}to{transform:none}} @media (prefers-reduced-motion:reduce){.ds-seal--on svg{animation:none}}"
+    },
+    {
+      "name": "Option Card",
+      "kind": "card",
+      "refersTo": "option-card",
+      "description": "Pack choice on the paper label: roast-line edge at rest, ink edge on yellow tint when on.",
+      "html": "<div class=\"ds-options\" dir=\"rtl\"><label class=\"ds-option ds-option--on\"><span class=\"ds-seal ds-seal--on\"><svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" aria-hidden=\"true\"><path d=\"M5.5 12.5l4.2 4.2 8.8-9.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span class=\"ds-option__t\"><b>التشكيلة الأولى</b><span>1000 دج</span></span></label><label class=\"ds-option\"><span class=\"ds-seal\"></span><span class=\"ds-option__t\"><b>التشكيلة الثانية</b><span>1500 دج</span></span></label></div>",
+      "css": ":host{--yellow:#f5c92b;--yellow-deep:#e5b51d;--yellow-tint:#fff4c7;--red:#b5130e;--red-deep:#8c0f0b;--ink:#2b1709;--ink-soft:#5a3a1f;--ink-faint:rgb(43 23 9 / 0.32);--line:#a07a52;--paper:#fffef8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:\"Rubik Variable\",\"Segoe UI\",Tahoma,sans-serif;color:var(--ink)} .ds-options{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:16px;background:var(--paper)} .ds-option{display:flex;align-items:center;gap:8px;padding:10px;border:2px solid var(--line);border-radius:14px;background:#fff;cursor:pointer;transition:border-color .2s,background-color .2s} .ds-option:hover{border-color:var(--ink)} .ds-option--on{border-color:var(--ink);background:var(--yellow-tint)} .ds-option__t{display:grid;line-height:1.25} .ds-option__t b{font-size:14.5px;font-weight:700} .ds-option__t span{font-size:16px;font-weight:800;color:var(--red-deep)} .ds-seal{width:26px;height:26px;flex:none;display:grid;place-items:center;border:2.5px solid var(--ink);border-radius:50%;background:var(--paper);color:#fff} .ds-seal--on{background:var(--red);border-color:var(--red-deep)} .ds-seal svg{width:17px;height:17px}"
+    },
+    {
+      "name": "Masthead Flap",
+      "kind": "nav",
+      "refersTo": "carton-seal",
+      "description": "The red top flap: centred white pill label and the rotated cash-on-delivery seal.",
+      "html": "<header class=\"ds-flap\" dir=\"rtl\"><div class=\"ds-flap__in\"><p class=\"ds-flap__label\"><span class=\"ds-flap__name\">ماجيقو</span><span class=\"ds-flap__latin\" lang=\"fr\">Magigoût</span></p><p class=\"ds-flap__seal\"><b>الدفع</b><span>عند الاستلام</span></p></div></header>",
+      "css": ":host{--yellow:#f5c92b;--yellow-deep:#e5b51d;--yellow-tint:#fff4c7;--red:#b5130e;--red-deep:#8c0f0b;--ink:#2b1709;--ink-soft:#5a3a1f;--ink-faint:rgb(43 23 9 / 0.32);--line:#a07a52;--paper:#fffef8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:\"Rubik Variable\",\"Segoe UI\",Tahoma,sans-serif;color:var(--ink)} .ds-flap{background:var(--red);color:#fff;border-bottom:5px solid var(--red-deep);box-shadow:0 8px 16px -10px rgb(74 8 4 / .6)} .ds-flap__in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:12px 14px 14px} .ds-flap__label{grid-column:2;grid-row:1;display:grid;justify-items:center;margin:0;padding:3px 26px 7px;border-radius:999px;background:#fff;color:var(--red);box-shadow:inset 0 0 0 2px var(--red),0 0 0 3px #fff,0 6px 12px -6px rgb(74 8 4 / .7)} .ds-flap__name{font-size:27px;font-weight:800;line-height:1.2} .ds-flap__latin{font-size:11px;font-weight:600;letter-spacing:.08em;line-height:1;color:var(--ink-soft)} .ds-flap__seal{grid-column:1;grid-row:1;justify-self:start;width:86px;height:86px;margin:0;display:grid;place-content:center;border-radius:50%;text-align:center;line-height:1.1;background:var(--yellow);color:var(--red-deep);outline:1.5px dashed var(--red-deep);outline-offset:-6px;transform:rotate(-10deg)} .ds-flap__seal b{font-size:16px;font-weight:800} .ds-flap__seal span{font-size:11.5px;font-weight:700}"
+    },
+    {
+      "name": "Sticky Order Bar",
+      "kind": "custom",
+      "refersTo": "sticky-bar",
+      "description": "Roast-ink bottom bar with the chosen pack, its yellow price and a small red order button.",
+      "html": "<div class=\"ds-sticky\" dir=\"rtl\"><p class=\"ds-sticky__t\"><span>التشكيلة الأولى</span><b>1000 دج</b></p><button class=\"ds-sticky__btn\">اطلب الآن</button></div>",
+      "css": ":host{--yellow:#f5c92b;--yellow-deep:#e5b51d;--yellow-tint:#fff4c7;--red:#b5130e;--red-deep:#8c0f0b;--ink:#2b1709;--ink-soft:#5a3a1f;--ink-faint:rgb(43 23 9 / 0.32);--line:#a07a52;--paper:#fffef8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:\"Rubik Variable\",\"Segoe UI\",Tahoma,sans-serif;color:var(--ink)} .ds-sticky{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:560px;padding:8px;padding-inline-start:16px;border-radius:18px;background:var(--ink);color:#fff;box-shadow:0 16px 30px -14px rgb(43 23 9 / .85)} .ds-sticky__t{display:grid;margin:0;font-size:14px;line-height:1.25} .ds-sticky__t b{font-size:19px;font-weight:800;color:var(--yellow)} .ds-sticky__btn{min-height:48px;padding:0 22px;border:0;border-radius:16px;background:var(--red);color:#fff;font:800 17px/1 \"Rubik Variable\",sans-serif;cursor:pointer;transition:background-color .18s} .ds-sticky__btn:hover{background:var(--red-deep)} .ds-sticky__btn:focus-visible{outline:3px solid #fff;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Carton Opened Flat",
+    "overview": "The page is a Magigoût box unfolded onto the table. Packaging yellow is the ground of everything, the box's red top flap carries the masthead, and the white back label becomes the order form. Each flavour keeps the colour of its own carton, so a pack's contents read as a column of colour swatches and two packs compare row by row like two print proofs side by side.\n\nThe system is warm, dense and direct, built for a phone held in one hand. One rounded Arabic sans sets everything from the seal text to the price numerals, always heavy where it matters (800 for prices, counts and titles). Ink is roast brown, never grey. Surfaces are flat colour with printed details (dashed rules, a rotated round seal, pill chips) and only soft, low shadows that lift real objects: the packshots, the paper label, the red button. The page is right to left Arabic (`lang=\"ar\" dir=\"rtl\"`) throughout.\n\nThe one moment of motion is the stamp: choosing a pack presses its radio like a carton seal, lights that column's chips at full carton colour, and lets the other column recede to a faded print. Nothing enters on scroll.",
+    "keyCharacteristics": [
+      "Carton yellow ground, red flap masthead, white paper label for the form.",
+      "One colour per flavour, taken from the real boxes, as solid pill chips.",
+      "One typeface, Rubik Variable, self-hosted; weight does the hierarchy.",
+      "Roast-brown ink at every text and focus level; red is a reserved signal.",
+      "The chosen column is lit, the other recedes as a print tint.",
+      "One authored motion, the stamp; everything else is short colour and opacity."
+    ],
+    "rules": [
+      {
+        "name": "The Reserved Red Rule",
+        "body": "Red marks five things only: the masthead flap, prices on the paper label, the اطلب الآن button, the selected radio stamp, and errors. Headers are ink on paper over an ink rule. Red never marks focus.",
+        "section": "colors"
+      },
+      {
+        "name": "The Roast Ink Rule",
+        "body": "Text, rules and focus are roast brown at three strengths (ink, soft, faint). No neutral grey enters the page.",
+        "section": "colors"
+      },
+      {
+        "name": "The Print Tint Rule",
+        "body": "A receded chip is `color-mix(in srgb, <chip colour> 22%, carton-yellow)` with a border at 75% chip colour and soft-roast text. 22% is a ceiling set by contrast: harira at 22% is the floor case at about 4.54:1 against 14px soft-roast labels. A stronger tint requires a darker label.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Face Rule",
+        "body": "Rubik sets every word and numeral. Hierarchy comes from weight (500 to 800) and size, never from a second family.",
+        "section": "typography"
+      },
+      {
+        "name": "The Heavy Number Rule",
+        "body": "Prices and counts are 800 with tabular numerals; their units are smaller and lighter beside them.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tinted Shadow Rule",
+        "body": "Every shadow is tinted from the surface above it (red-brown under red, roast under paper and ink) with a negative spread so it stays a contact shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep carton yellow as the page ground and the paper label as the only white surface.",
+      "**Do** give every flavour its own carton colour and a text colour that clears 4.5:1; keep the colours in `src/data/flavours.js`.",
+      "**Do** recede the unchosen option as a print: opacity .62 and saturate .25 on photos, soft-roast text, chips at 22% tint with a 75% border.",
+      "**Do** keep focus rings roast ink (3px, 3px offset; 2px offset on fields).",
+      "**Do** set prices and counts at 800 with tabular numerals, units smaller beside them.",
+      "**Do** keep the stamp the one authored motion: transform only, from a visible state, on `cubic-bezier(0.16, 1, 0.3, 1)`; other changes are 0.15 to 0.36s colour, opacity and position transitions, and reduced motion collapses them all.",
+      "**Do** write Arabic right to left, with phone numbers isolated (`bdi`, `dir=\"ltr\"` inputs aligned right)."
+    ],
+    "donts": [
+      "**Don't** use red for headers, focus, decoration or anything outside the five reserved uses.",
+      "**Don't** use neutral grey for text, borders or shadows; use the roast-ink strengths.",
+      "**Don't** raise the receded chip tint above 22% without darkening its label.",
+      "**Don't** use roast-line for text; it is an edge colour at about 3.9:1.",
+      "**Don't** use faint roast on the paper label; it belongs to yellow surfaces.",
+      "**Don't** add a second typeface or a system display face.",
+      "**Don't** add scroll-triggered entrances, timers, counters or urgency devices.",
+      "**Don't** use white product cards or a grey page; the packs sit directly on yellow."
+    ]
+  }
+}

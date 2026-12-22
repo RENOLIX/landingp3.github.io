@@ -441,7 +441,7 @@
       "kind": "nav",
       "refersTo": "masthead-flap",
       "description": "The red top flap: the centred brand logo, nothing else.",
-      "html": "<header class=\"ds-flap\" dir=\"rtl\"><img class=\"ds-flap__logo\" src=\"/logo.webp\" width=\"720\" height=\"252\" alt=\"ماجيقو Magigoût\"></header>",
+      "html": "<header class=\"ds-flap\" dir=\"rtl\"><img class=\"ds-flap__logo\" src=\"/logo.svg\" width=\"2913\" height=\"1004\" alt=\"ماجيقو Magigoût\"></header>",
       "css": ":host{--yellow:#f5c92b;--yellow-deep:#e5b51d;--yellow-tint:#fff4c7;--red:#b5130e;--red-deep:#8c0f0b;--ink:#2b1709;--ink-soft:#5a3a1f;--ink-faint:rgb(43 23 9 / 0.32);--line:#a07a52;--paper:#fffef8;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:\"Rubik Variable\",\"Segoe UI\",Tahoma,sans-serif;color:var(--ink)} .ds-flap{background:var(--red);color:#fff;border-bottom:5px solid var(--red-deep);box-shadow:0 8px 16px -10px rgb(74 8 4 / .6)} .ds-flap{display:grid;justify-items:center;padding:12px 14px 11px} .ds-flap__logo{width:212px;height:auto}"
     },
     {

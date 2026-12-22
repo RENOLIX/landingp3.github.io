@@ -40,6 +40,6 @@ Les tarifs sont dans [`src/data/delivery.js`](src/data/delivery.js) : une ligne 
 
 ## Images
 
-`public/logo.webp` est le logo détouré à partir de la photo de profil Instagram. Si tu as le fichier original (PNG ou SVG), il sera plus net.
+`public/logo.svg` est le logo redessiné en vectoriel à partir de la photo de profil Instagram, donc net à toutes les tailles. Si tu as le fichier original de la marque (SVG, AI ou PDF), remplace-le.
 
 `public/packs/pack-1.webp` et `pack-2.webp` sont les produits détourés à partir des visuels Instagram de @magigoutalgerie (fond bois, flèches, textes et icône Instagram retirés). Pour une meilleure netteté, remplace-les par des photos produit en haute définition sur fond transparent, avec les mêmes noms de fichiers. Les fichiers `.webp.json` placés à côté notent l'origine de chaque image : mets-les à jour si tu changes les photos.

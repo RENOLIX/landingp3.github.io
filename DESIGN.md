@@ -349,7 +349,7 @@ Plain written contents under each pack's arrow (`.contents` > `ul.list[data-pack
 - **Error:** red border, Error Field Blush fill, and a deep-red 14px/600 message with an alert icon below the field. Form-level problems use a red-bordered alert block on Alert Blush.
 
 ### Navigation
-None. The masthead flap is the only header: a red band holding the brand logo (the white Magigoût flag, public/logo.webp), centred, 212px wide and 264px from 720px, nothing else.
+None. The masthead flap is the only header: a red band holding the brand logo (the white Magigoût flag, public/logo.svg), centred, 212px wide and 264px from 720px, nothing else.
 
 ### Radio Seal (signature)
 A 26px circle with a 2.5px ink ring on paper. Selecting it fills it flap red with a deep-red ring and stamps a white check in: `stamp` keyframes from `scale(1.6) rotate(-16deg)` to none, 0.34s on the exponential ease-out (`cubic-bezier(0.16, 1, 0.3, 1)`), transform only, from a visible state. The sent confirmation reuses the same stamp at 64px (0.42s).

@@ -42,7 +42,7 @@ Magigoût (ماجيقو) is an Algerian seasoning brand: bouillon powder in sach
 
 - Name: Magigoût, written ماجيقو in Arabic.
 - Slogan used by the brand: "ماجيقو.. سر بنة زمان". It is Darija, so it is not shown on this page.
-- Packaging: one colour per flavour (chicken red and yellow, lamb brown, beef green, cheese orange, harira red), red Magigoût script wordmark, round red logo. Logo in use: the white flag with the blue and red wordmark, public/logo.webp (cut out from the client's Instagram profile picture).
+- Packaging: one colour per flavour (chicken red and yellow, lamb brown, beef green, cheese orange, harira red), red Magigoût script wordmark, round red logo. Logo in use: the white flag with the blue and red wordmark, public/logo.svg (vector redraw traced from the client's Instagram profile picture).
 - Voice on this page: Modern Standard Arabic, plain and direct. (The brand's Instagram speaks Darija.)
 
 ## Evidence on Hand

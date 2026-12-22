@@ -43,7 +43,7 @@ export default function App() {
   }
 
   function goToOrder() {
-    const firstEmpty = ['nom', 'telephone', 'wilaya', 'adresse'].find((k) => !form.values[k]) || 'nom'
+    const firstEmpty = ['nom', 'telephone', 'wilaya', 'commune'].find((k) => !form.values[k]) || 'nom'
     focusField(firstEmpty)
   }
 
@@ -55,7 +55,6 @@ export default function App() {
         <OrderPanel ref={orderRef} form={form} onSubmit={handleSubmit} onStartOver={startOver} />
       </main>
       <footer className="foot">
-        <p className="foot__slogan">ماجيقو.. سر بنة زمان</p>
         <p>
           تابعنا على إنستغرام{' '}
           <a href={INSTAGRAM} target="_blank" rel="noopener" dir="ltr">

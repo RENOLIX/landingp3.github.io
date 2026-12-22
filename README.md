@@ -5,7 +5,7 @@ Page de commande en arabe pour les deux packs Magigoût :
 - **التشكيلة الأولى · 1000 دج** : 3 boîtes de 30 sachets (poulet, mouton, bœuf) et 2 boîtes de 15 sachets (fromage, harira).
 - **التشكيلة الثانية · 1500 دج** : 2 boîtes de 30 sachets (poulet, mouton), 3 boîtes de 15 sachets (fromage, légumes, poulet-légumes), 2 pots de 22 cubes (bœuf, poulet), 6 tablettes de cubes (harira, ail-persil, tomate, safran, smen, poulet) et 1 sachet de harira.
 
-Le visiteur choisit son pack, remplit le formulaire (nom, téléphone, wilaya, adresse) et paie à la livraison.
+Le visiteur choisit son pack, remplit le formulaire (nom, téléphone, wilaya, commune, livraison à domicile ou au bureau), voit le total et paie à la livraison.
 
 En ligne : https://renolix.github.io/landingp3.github.io/
 
@@ -33,6 +33,10 @@ npm run dev
 ## Mise en ligne
 
 Chaque push sur `main` relance le workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), qui construit la page et la publie sur GitHub Pages.
+
+## Prix de livraison
+
+Les tarifs sont dans [`src/data/delivery.js`](src/data/delivery.js) : une ligne par wilaya, `[domicile, bureau]` en DA. Ils ont été relevés sur la boutique NutriGum le 22/12/2026 et ne se mettent pas à jour tout seuls : si tu changes un prix là-bas, change-le ici aussi. `null` = mode indisponible. Les wilayas 54 et 56 n'ont pas de tarif : la page affiche que le prix est confirmé par téléphone.
 
 ## Images
 

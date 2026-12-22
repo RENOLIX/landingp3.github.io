@@ -1,6 +1,8 @@
 import { forwardRef, useEffect, useRef } from 'react'
 import { PACKS, formatPrice } from '../data/packs.js'
 import { WILAYAS } from '../data/wilayas.js'
+import { COMMUNES } from '../data/communes.js'
+import { MODES, deliveryQuote } from '../data/delivery.js'
 import { formatPhone } from '../lib/order.js'
 import { Alert, Check, Spinner, Truck } from './icons.jsx'
 
@@ -29,6 +31,35 @@ function Field({ name, label, hint, error, children }) {
   )
 }
 
+function Option({ id, name, value, checked, disabled, title, price, onChoose }) {
+  return (
+    <label className={`option${checked ? ' is-on' : ''}${disabled ? ' is-off' : ''}`}>
+      <input
+        className="sr-only"
+        type="radio"
+        name={name}
+        id={id}
+        value={value}
+        checked={checked}
+        disabled={disabled}
+        onChange={onChoose}
+      />
+      <span className="radio-seal" aria-hidden="true">{checked && <Check />}</span>
+      <span className="option__text">
+        <span className="option__name">{title}</span>
+        <span className="option__price">{price}</span>
+      </span>
+    </label>
+  )
+}
+
+function deliveryPrice(wilaya, mode) {
+  if (!wilaya) return 'حسب الولاية'
+  const { available, fee } = deliveryQuote(wilaya, mode)
+  if (!available) return 'غير متوفر'
+  return fee === null ? 'يُؤكَّد عبر الهاتف' : formatPrice(fee)
+}
+
 function Sent({ order, onStartOver }) {
   const titleRef = useRef(null)
   useEffect(() => {
@@ -43,15 +74,15 @@ function Sent({ order, onStartOver }) {
     return (
       <div className="sent" role="status">
         <h2 className="sent__title" tabIndex={-1} ref={titleRef}>
-          بقات خطوة وحدة
+          بقيت خطوة واحدة
         </h2>
-        <p>اضغط على الزر وابعث الرسالة في واتساب، باش يوصلنا طلبك.</p>
+        <p>اضغط على الزر وأرسل الرسالة عبر واتساب ليصلنا طلبك.</p>
         <a className="button button--green" href={order.whatsappUrl} target="_blank" rel="noopener">
-          ابعث الطلب في واتساب
+          أرسل الطلب عبر واتساب
         </a>
         <Recap order={order} />
         <button type="button" className="link-button" onClick={() => onStartOver(true)}>
-          بدّل الطلب
+          تعديل الطلب
         </button>
       </div>
     )
@@ -62,15 +93,15 @@ function Sent({ order, onStartOver }) {
         <Check />
       </span>
       <h2 className="sent__title" tabIndex={-1} ref={titleRef}>
-        يعطيك الصحة، طلبك وصلنا!
+        شكرًا لك، وصلنا طلبك
       </h2>
       <p>
-        رح نعيطولك على <bdi className="phone">{formatPhone(order.telephone)}</bdi> باش نأكدو الطلب وسعر التوصيل. تخلّص كي يوصلك.
+        سنتصل بك على الرقم <bdi className="phone">{formatPhone(order.telephone)}</bdi> لتأكيد الطلب. الدفع عند الاستلام.
       </p>
       <Recap order={order} />
       {order.whatsappUrl && (
         <a className="button button--ghost" href={order.whatsappUrl} target="_blank" rel="noopener">
-          ابعث نسخة في واتساب
+          أرسل نسخة عبر واتساب
         </a>
       )}
       <button type="button" className="link-button" onClick={() => onStartOver(false)}>
@@ -98,22 +129,36 @@ function Recap({ order }) {
         <dd>{order.wilaya}</dd>
       </div>
       <div>
-        <dt>العنوان</dt>
-        <dd>{order.adresse}</dd>
+        <dt>البلدية</dt>
+        <dd>{order.commune}</dd>
+      </div>
+      {order.adresse && (
+        <div>
+          <dt>العنوان</dt>
+          <dd>{order.adresse}</dd>
+        </div>
+      )}
+      <div>
+        <dt>{order.livraison}</dt>
+        <dd>{order.prix_livraison}</dd>
+      </div>
+      <div className="is-total">
+        <dt>المجموع</dt>
+        <dd>{order.total}</dd>
       </div>
     </dl>
   )
 }
 
 const OrderPanel = forwardRef(function OrderPanel({ form, onSubmit, onStartOver }, ref) {
-  const { values, errors, status, pack, sentOrder, update, blur } = form
+  const { values, errors, status, pack, fee, total, sentOrder, update, blur } = form
   const sending = status.state === 'sending'
   const described = (name) => (errors[name] ? `e-${name}` : undefined)
 
   return (
     <section className="order" id="commande" aria-labelledby="order-title" ref={ref}>
       <h2 className="order__head" id="order-title">
-        {status.state === 'sent' ? 'تم الطلب' : 'كمّل الطلب'}
+        {status.state === 'sent' ? 'تم إرسال الطلب' : 'أكمل طلبك'}
       </h2>
 
       {status.state === 'sent' && sentOrder ? (
@@ -123,27 +168,18 @@ const OrderPanel = forwardRef(function OrderPanel({ form, onSubmit, onStartOver 
           <fieldset className={`choice${errors.pack ? ' has-error' : ''}`} aria-describedby={described('pack')}>
             <legend className="field__label">التشكيلة</legend>
             <div className="choice__options">
-              {PACKS.map((p) => {
-                const on = values.pack === p.id
-                return (
-                  <label className={`option${on ? ' is-on' : ''}`} key={p.id}>
-                    <input
-                      className="sr-only"
-                      type="radio"
-                      name="pack"
-                      id={p.id === PACKS[0].id ? 'f-pack' : undefined}
-                      value={p.id}
-                      checked={on}
-                      onChange={() => update('pack', p.id)}
-                    />
-                    <span className="radio-seal" aria-hidden="true">{on && <Check />}</span>
-                    <span className="option__text">
-                      <span className="option__name">{p.name}</span>
-                      <span className="option__price">{formatPrice(p.price)}</span>
-                    </span>
-                  </label>
-                )
-              })}
+              {PACKS.map((p, i) => (
+                <Option
+                  key={p.id}
+                  id={i === 0 ? 'f-pack' : undefined}
+                  name="pack"
+                  value={p.id}
+                  checked={values.pack === p.id}
+                  title={p.name}
+                  price={formatPrice(p.price)}
+                  onChoose={() => update('pack', p.id)}
+                />
+              ))}
             </div>
             <FieldError id="e-pack" message={errors.pack} />
           </fieldset>
@@ -192,7 +228,7 @@ const OrderPanel = forwardRef(function OrderPanel({ form, onSubmit, onStartOver 
               aria-invalid={!!errors.wilaya}
               aria-describedby={described('wilaya')}
             >
-              <option value="">اختار الولاية</option>
+              <option value="">اختر الولاية</option>
               {WILAYAS.map((w) => (
                 <option key={w.code} value={w.code}>
                   {w.label}
@@ -201,34 +237,73 @@ const OrderPanel = forwardRef(function OrderPanel({ form, onSubmit, onStartOver 
             </select>
           </Field>
 
-          <Field name="adresse" label="البلدية والعنوان" error={errors.adresse}>
-            <textarea
-              id="f-adresse"
-              name="adresse"
-              rows={2}
-              autoComplete="street-address"
-              placeholder="البلدية، الحي، رقم الدار"
-              value={values.adresse}
-              onChange={(e) => update('adresse', e.target.value)}
-              onBlur={() => blur('adresse')}
-              aria-invalid={!!errors.adresse}
-              aria-describedby={described('adresse')}
-            />
+          <Field name="commune" label="البلدية" error={errors.commune}>
+            <select
+              id="f-commune"
+              name="commune"
+              autoComplete="address-level2"
+              disabled={!values.wilaya}
+              value={values.commune}
+              onChange={(e) => update('commune', e.target.value)}
+              aria-invalid={!!errors.commune}
+              aria-describedby={described('commune')}
+            >
+              <option value="">{values.wilaya ? 'اختر البلدية' : 'اختر الولاية أولًا'}</option>
+              {(COMMUNES[values.wilaya] || []).map((c) => (
+                <option key={c} value={c}>
+                  {c}
+                </option>
+              ))}
+            </select>
           </Field>
+
+          <fieldset className="choice">
+            <legend className="field__label">طريقة التوصيل</legend>
+            <div className="choice__options">
+              {MODES.map((m) => (
+                <Option
+                  key={m.id}
+                  name="mode"
+                  value={m.id}
+                  checked={values.mode === m.id}
+                  disabled={!deliveryQuote(values.wilaya, m.id).available}
+                  title={m.name}
+                  price={deliveryPrice(values.wilaya, m.id)}
+                  onChoose={() => update('mode', m.id)}
+                />
+              ))}
+            </div>
+          </fieldset>
+
+          {values.mode === 'domicile' && (
+            <Field name="adresse" label="العنوان" hint="(اختياري)">
+              <textarea
+                id="f-adresse"
+                name="adresse"
+                rows={2}
+                autoComplete="street-address"
+                placeholder="الحي، الشارع، رقم المنزل"
+                value={values.adresse}
+                onChange={(e) => update('adresse', e.target.value)}
+              />
+            </Field>
+          )}
 
           <dl className="summary">
             <div>
               <dt>التشكيلة</dt>
-              <dd>{pack ? `${pack.name} · ${formatPrice(pack.price)}` : 'ما اخترتش مازال'}</dd>
+              <dd>{pack ? `${pack.name} · ${formatPrice(pack.price)}` : 'لم تُختر بعد'}</dd>
             </div>
             <div>
               <dt>التوصيل</dt>
-              <dd>سعره يتأكد معاك في الهاتف</dd>
+              <dd>{deliveryPrice(values.wilaya, values.mode)}</dd>
             </div>
-            <div>
-              <dt>الدفع</dt>
-              <dd>عند الاستلام</dd>
-            </div>
+            {pack && (
+              <div className="is-total">
+                <dt>المجموع</dt>
+                <dd>{fee === null ? `${formatPrice(pack.price)} + التوصيل` : formatPrice(total)}</dd>
+              </div>
+            )}
           </dl>
 
           {status.state === 'failed' && (
@@ -236,7 +311,7 @@ const OrderPanel = forwardRef(function OrderPanel({ form, onSubmit, onStartOver 
               <Alert className="icon" />
               {status.reason === 'unconfigured' ? (
                 <p>
-                  الطلب ما تبعثش: استقبال الطلبات مازال ما تفعّلش في هاد الصفحة. ابعثلنا طلبك في إنستغرام{' '}
+                  لم يُرسل الطلب: استقبال الطلبات غير مفعّل بعد في هذه الصفحة. راسلنا على إنستغرام{' '}
                   <a href={INSTAGRAM} target="_blank" rel="noopener" dir="ltr">
                     @magigoutalgerie
                   </a>
@@ -244,12 +319,12 @@ const OrderPanel = forwardRef(function OrderPanel({ form, onSubmit, onStartOver 
                 </p>
               ) : (
                 <p>
-                  ما قدرناش نبعثو الطلب. شوف الأنترنت وعاود اضغط «اطلب الآن».
+                  تعذّر إرسال الطلب. تحقّق من اتصالك بالإنترنت ثم اضغط «اطلب الآن» مرة أخرى.
                   {status.whatsappUrl && (
                     <>
                       {' '}
                       <a href={status.whatsappUrl} target="_blank" rel="noopener">
-                        ولا ابعثو في واتساب
+                        أو أرسله عبر واتساب
                       </a>
                       .
                     </>
@@ -263,19 +338,19 @@ const OrderPanel = forwardRef(function OrderPanel({ form, onSubmit, onStartOver 
             {sending ? (
               <>
                 <Spinner className="icon spin" />
-                راهو يتبعث…
+                جارٍ الإرسال…
               </>
             ) : (
               <>
                 اطلب الآن
-                {pack && <span className="button__price">{formatPrice(pack.price)}</span>}
+                {pack && <span className="button__price">{formatPrice(total)}</span>}
               </>
             )}
           </button>
 
           <p className="cod">
             <Truck className="icon" />
-            ما تخلّص والو دركا: تخلّص كي يوصلك الطلب.
+            لا تدفع شيئًا الآن، الدفع عند الاستلام.
           </p>
         </form>
       )}

@@ -243,10 +243,6 @@
         "displayName": "Display Unit",
         "purpose": "The دج suffix beside a display price."
       },
-      "slogan": {
-        "displayName": "Slogan",
-        "purpose": "Footer slogan in deep red."
-      },
       "title": {
         "displayName": "Title",
         "purpose": "Order panel header and sent confirmation."

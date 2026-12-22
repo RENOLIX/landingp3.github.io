@@ -1,19 +1,22 @@
 import { useState } from 'react'
 import { PACKS, formatPrice } from '../data/packs.js'
 import { WILAYAS } from '../data/wilayas.js'
+import { MODES, deliveryQuote } from '../data/delivery.js'
 import { formatPhone, isAlgerianMobile, normalizePhone, sendOrder } from './order.js'
 
-const EMPTY = { pack: '', nom: '', telephone: '', wilaya: '', adresse: '' }
+const EMPTY = { pack: '', nom: '', telephone: '', wilaya: '', commune: '', mode: 'domicile', adresse: '' }
+
+const BY_PHONE = 'يُؤكَّد عبر الهاتف'
 
 const CHECKS = {
-  pack: (v) => (v ? '' : 'اختار التشكيلة قبل ما تكمّل.'),
-  nom: (v) => (v.trim().length >= 3 ? '' : 'اكتب الاسم واللقب.'),
-  telephone: (v) => (isAlgerianMobile(normalizePhone(v)) ? '' : 'الرقم لازم يبدا بـ 05 ولا 06 ولا 07 وفيه 10 أرقام.'),
-  wilaya: (v) => (v ? '' : 'اختار الولاية.'),
-  adresse: (v) => (v.trim().length >= 3 ? '' : 'اكتب البلدية والعنوان باش يوصلك الطلب.'),
+  pack: (v) => (v ? '' : 'اختر التشكيلة أولًا.'),
+  nom: (v) => (v.trim().length >= 3 ? '' : 'أدخل الاسم واللقب.'),
+  telephone: (v) => (isAlgerianMobile(normalizePhone(v)) ? '' : 'يجب أن يبدأ الرقم بـ 05 أو 06 أو 07 وأن يتكوّن من 10 أرقام.'),
+  wilaya: (v) => (v ? '' : 'اختر الولاية.'),
+  commune: (v) => (v ? '' : 'اختر البلدية.'),
 }
 
-export const FIELD_ORDER = ['pack', 'nom', 'telephone', 'wilaya', 'adresse']
+export const FIELD_ORDER = ['pack', 'nom', 'telephone', 'wilaya', 'commune']
 
 export function useOrderForm() {
   const [values, setValues] = useState(EMPTY)
@@ -22,16 +25,25 @@ export function useOrderForm() {
   const [sentOrder, setSentOrder] = useState(null)
 
   const pack = PACKS.find((p) => p.id === values.pack) || null
+  const { fee } = deliveryQuote(values.wilaya, values.mode)
+  const total = pack ? pack.price + (fee ?? 0) : null
 
   function update(name, value) {
-    setValues((v) => ({ ...v, [name]: value }))
+    setValues((v) => {
+      const next = { ...v, [name]: value }
+      if (name === 'wilaya') {
+        next.commune = ''
+        if (!deliveryQuote(value, v.mode).available) next.mode = 'domicile'
+      }
+      return next
+    })
     // an error clears as soon as the field becomes valid, never appears while typing
-    setErrors((e) => (e[name] && !CHECKS[name](value) ? { ...e, [name]: '' } : e))
+    setErrors((e) => (e[name] && !CHECKS[name]?.(value) ? { ...e, [name]: '' } : e))
     if (status.state === 'failed') setStatus({ state: 'idle' })
   }
 
   function blur(name) {
-    if (name === 'pack' || !values[name]) return
+    if (!CHECKS[name] || !values[name]) return
     const message = CHECKS[name](values[name])
     setErrors((e) => ({ ...e, [name]: message }))
     // a valid number is rewritten in Latin digits, grouped like it is read aloud
@@ -59,7 +71,11 @@ export function useOrderForm() {
       nom: values.nom.trim(),
       telephone,
       wilaya: wilaya ? wilaya.label : values.wilaya,
-      adresse: values.adresse.trim(),
+      commune: values.commune,
+      livraison: MODES.find((m) => m.id === values.mode).full,
+      prix_livraison: fee === null ? BY_PHONE : formatPrice(fee),
+      total: fee === null ? `${formatPrice(pack.price)} + التوصيل` : formatPrice(total),
+      adresse: values.mode === 'domicile' ? values.adresse.trim() : '',
       page: window.location.href,
     }
 
@@ -83,5 +99,5 @@ export function useOrderForm() {
     setStatus({ state: 'idle' })
   }
 
-  return { values, errors, status, pack, sentOrder, update, blur, submit, reset }
+  return { values, errors, status, pack, fee, total, sentOrder, update, blur, submit, reset }
 }

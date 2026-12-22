@@ -3,8 +3,8 @@
 // 2. Déployer > Nouveau déploiement > Application Web : « Exécuter en tant que : moi », « Accès : tout le monde ».
 // 3. Copie l'URL qui finit par /exec dans public/config.js (googleSheetUrl) et pousse sur GitHub.
 const SHEET_NAME = 'Commandes';
-const COLUMNS = ['date', 'pack', 'prix', 'nom', 'telephone', 'wilaya', 'adresse', 'page'];
-const HEADERS = ['Date', 'Pack', 'Prix', 'Nom', 'Téléphone', 'Wilaya', 'Adresse', 'Page'];
+const COLUMNS = ['date', 'pack', 'prix', 'nom', 'telephone', 'wilaya', 'commune', 'livraison', 'prix_livraison', 'total', 'adresse', 'page'];
+const HEADERS = ['Date', 'Pack', 'Prix', 'Nom', 'Téléphone', 'Wilaya', 'Commune', 'Livraison', 'Prix livraison', 'Total', 'Adresse', 'Page'];
 
 function doPost(e) {
   const lock = LockService.getScriptLock();

@@ -37,8 +37,11 @@ export function orderMessage(order) {
     `الاسم: ${order.nom}`,
     `الهاتف: ${order.telephone}`,
     `الولاية: ${order.wilaya}`,
-    `العنوان: ${order.adresse}`,
-  ].join('\n')
+    `البلدية: ${order.commune}`,
+    `التوصيل: ${order.livraison} (${order.prix_livraison})`,
+    order.adresse && `العنوان: ${order.adresse}`,
+    `المجموع: ${order.total}`,
+  ].filter(Boolean).join('\n')
 }
 
 const whatsappLink = (number, order) => `https://wa.me/${number}?text=${encodeURIComponent(orderMessage(order))}`
@@ -65,7 +68,7 @@ async function postWeb3Forms(accessKey, order) {
     headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
     body: JSON.stringify({
       access_key: accessKey,
-      subject: `Nouvelle commande Magigoût - ${order.pack} - ${order.prix}`,
+      subject: `Nouvelle commande Magigoût - ${order.pack} - ${order.total}`,
       from_name: 'Landing Magigoût',
       ...order,
     }),

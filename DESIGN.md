@@ -35,10 +35,6 @@ typography:
     fontSize: "18px"
     fontWeight: 700
     lineHeight: 1
-  slogan:
-    fontFamily: "'Rubik Variable', 'Segoe UI', Tahoma, sans-serif"
-    fontSize: "21px"
-    fontWeight: 800
   title:
     fontFamily: "'Rubik Variable', 'Segoe UI', Tahoma, sans-serif"
     fontSize: "22px"
@@ -254,7 +250,7 @@ A packaging palette: saturated carton yellow and flap red, roast-brown ink and w
 
 ### Secondary
 - **Flap Red** (`flap-red`): the masthead flap, the اطلب الآن button, the selected radio stamp, the sent stamp, error borders, text selection, the caret and the native accent colour.
-- **Deep Flap Red** (`flap-red-deep`): the red at text weight. Prices on the paper label, the flavour line of each contents item, error text, the footer slogan, the flap's bottom fold (5px), and the button's hover and sending state.
+- **Deep Flap Red** (`flap-red-deep`): the red at text weight. Prices on the paper label, the flavour line of each contents item, error text, the flap's bottom fold (5px), and the button's hover and sending state.
 
 ### Neutral
 - **Roast Ink** (`roast-ink`): all primary text, the contents counts and items, field and panel borders, the order header rule, focus rings, the radio ring at rest, the drawn arrows and the sticky bar's body.
@@ -286,7 +282,6 @@ A packaging palette: saturated carton yellow and flap red, roast-brown ink and w
 ### Hierarchy
 - **Display** (800, clamp(36px, 10.5vw, 56px), line-height 1, -0.02em, tabular numerals): pack prices only, with the دج unit beside them in **Display Unit** (700, 18px).
 - **Headline** (800, clamp(25px, 6.6vw, 38px), 1.2, balanced wrap): the single page heading.
-- **Slogan** (800, 21px): the footer slogan in deep red.
 - **Title** (800, 22px, 1.3): the order panel header and the sent confirmation.
 - **List Count** (800, 22px; **List Count Wide** 27px from 720px, tabular): the bold box count that opens each contents item.
 - **List Item** (700, 16px, 1.3; **List Item Wide** 17px from 720px): the item after the count, in ink.
@@ -345,8 +340,8 @@ Plain written contents under each pack's arrow (`.contents` > `ul.list[data-pack
 
 ### Cards / Containers
 - **Order panel (the white back label):** label-paper, 2px roast-ink border, 24px radius, paper-label shadow, header in 22px/800 ink over a 2px ink rule.
-- **Option cards:** white, 2px roast-line border, 14px radius, radio seal plus name and deep-red price; selected becomes ink-bordered on yellow tint; in error, red-bordered.
-- **Summary and recap:** dashed roast-line borders, terms in soft roast, values in 700 ink.
+- **Option cards:** white, 2px roast-line border, 14px radius, radio seal plus name and deep-red price; selected becomes ink-bordered on yellow tint; in error, red-bordered; unavailable (a delivery mode a wilaya lacks), dashed border, no fill, soft roast text. Used for the pack and for home or desk delivery.
+- **Summary and recap:** dashed roast-line borders, terms in soft roast, values in 700 ink; the total line in ink with a 20px/800 value.
 
 ### Inputs / Fields
 - **Style:** white, 2px roast-ink border, 14px radius, 52px minimum height, 16px text, placeholder in Roast Placeholder. The select carries a drawn chevron on the inline-end side.

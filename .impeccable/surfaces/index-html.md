@@ -11,15 +11,15 @@ index.html, the whole Magigoût assortments order page. Visitor mode: Persuade.
 
 ## Audience, job, action
 
-Algerian home cooks on a phone, mostly from @magigoutalgerie on Instagram. Job: pick التشكيلة الأولى (1000 دج) or التشكيلة الثانية (1500 دج) and order it for cash on delivery. Action: choose a pack, fill name, phone, wilaya and address, press اطلب الآن.
+Algerian home cooks on a phone, mostly from @magigoutalgerie on Instagram. Job: pick التشكيلة الأولى (1000 دج) or التشكيلة الثانية (1500 دج) and order it for cash on delivery. Action: choose a pack, fill name, phone, wilaya, commune and delivery mode, press اطلب الآن.
 
 ## Proof and content
 
-The real cut-out packshots (public/packs/), the exact contents of each pack written as Arabic text, both prices, cash on delivery, delivery fee confirmed by phone. No reviews, counters, timers or stock claims.
+The real cut-out packshots (public/packs/), the exact contents of each pack written as Arabic text, both prices, cash on delivery, the delivery fee per wilaya for home or desk, and the total. Copy is Modern Standard Arabic, never Darija. No reviews, counters, timers or stock claims.
 
 ## Constraints
 
-Structure pinned by the client's sketch: header (centred label; the round cash-on-delivery seal was removed at the client's request), two packs side by side with radio and price, a drawn arrow under each pointing to that pack's written contents list, then four fields and the order button. The client asked for drawn arrows pointing to real text, never the photo's baked-in captions, and replaced the row-by-row swatch comparison (flavour-colour chips, empty cells, print-tint receding, totals row) with plain text lists. Order reception is not configured yet: the form must say so instead of faking success.
+Structure pinned by the client's sketch: header (centred label; the round cash-on-delivery seal was removed at the client's request), two packs side by side with radio and price, a drawn arrow under each pointing to that pack's written contents list, then the order fields and the order button. The client asked for drawn arrows pointing to real text, never the photo's baked-in captions, and replaced the row-by-row swatch comparison (flavour-colour chips, empty cells, print-tint receding, totals row) with plain text lists. Order reception is not configured yet: the form must say so instead of faking success.
 
 ## Direction contract
 
@@ -27,7 +27,7 @@ THESIS: The page is a Magigoût carton opened flat: one carton-yellow page under
 
 OWN-WORLD: Packaging yellow is the ground of the whole page. The carton's red top flap carries the masthead, holding only the centred brand logo. Each pack's contents are a centred list on the yellow: a bold count and item in roast ink, the units per box in soft roast, the flavours in deep flap red, items split by dashed faint-ink rules. The order panel is the carton's white back label, ruled in thin ink. Round carton seals mark the chosen pack. One rounded Arabic sans (Rubik) sets everything from labels to price numerals. Ink is deep roast brown, never grey.
 
-STORY: The visitor sees both assortments as real boxes, follows each drawn arrow down to a written list of exactly which boxes, how many units and which flavours that pack holds, taps one, fills four fields on the white back label and orders, knowing payment is on delivery and the delivery fee is confirmed by phone.
+STORY: The visitor sees both assortments as real boxes, follows each drawn arrow down to a written list of exactly which boxes, how many units and which flavours that pack holds, taps one, fills the white back label and orders, knowing the delivery fee, the total and that payment is on delivery.
 
 FIRST VIEWPORT: Phone 390 x 844: red flap masthead, the brand logo centred, nothing else. Below it on the one carton-yellow page, the two cut-out packs side by side, each with its radio, name and price at display size, and a drawn arrow under each leading down into the first items of its written contents list. The primary action is the pack choice, in view. Once a pack is chosen and the form is off screen, a bottom bar offers اطلب الآن. Desktop: same order in a centred column, packs larger.
 

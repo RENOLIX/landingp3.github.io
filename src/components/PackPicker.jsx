@@ -8,8 +8,8 @@ export default function PackPicker({ choice, onChoose }) {
   return (
     <section className="packs" aria-labelledby="packs-title" data-choice={choice || undefined}>
       <div className="intro">
-        <h1 id="packs-title">اختار التشكيلة لي عجبتك</h1>
-        <p>توصلك حتى لباب الدار، وتخلّص كي تستلم.</p>
+        <h1 id="packs-title">اختر التشكيلة التي تناسبك</h1>
+        <p>التوصيل إلى المنزل أو إلى المكتب، والدفع عند الاستلام.</p>
       </div>
 
       <div className="packs__grid" role="radiogroup" aria-labelledby="packs-title">
@@ -56,14 +56,14 @@ export default function PackPicker({ choice, onChoose }) {
 
       <div className="contents">
         {PACKS.map((p) => (
-          <ul className="list" data-pack={p.id} aria-label={`شنو كاين في ${p.name}`} key={p.id}>
+          <ul className="list" data-pack={p.id} aria-label={`محتوى ${p.name}`} key={p.id}>
             {ROWS.filter((row) => p.contents[row.key]).map((row) => {
               const c = p.contents[row.key]
               const flavours = c.flavours.join('، ')
               return (
                 <li className="list__item" key={row.key}>
                   <p className="list__what">
-                    <b>{c.count}</b> {row.item}
+                    <b>{c.count}</b> × {row.item}
                   </p>
                   {row.unit && <p className="list__unit">{row.unit}</p>}
                   {flavours !== row.item.replace('كيس ', '') && <p className="list__flavours">{flavours}</p>}

@@ -35,16 +35,6 @@ typography:
     fontSize: "18px"
     fontWeight: 700
     lineHeight: 1
-  masthead:
-    fontFamily: "'Rubik Variable', 'Segoe UI', Tahoma, sans-serif"
-    fontSize: "27px"
-    fontWeight: 800
-    lineHeight: 1.2
-  masthead-wide:
-    fontFamily: "'Rubik Variable', 'Segoe UI', Tahoma, sans-serif"
-    fontSize: "32px"
-    fontWeight: 800
-    lineHeight: 1.2
   slogan:
     fontFamily: "'Rubik Variable', 'Segoe UI', Tahoma, sans-serif"
     fontSize: "21px"
@@ -129,12 +119,6 @@ typography:
     fontSize: "14px"
     fontWeight: 600
     lineHeight: 1.5
-  masthead-latin:
-    fontFamily: "'Rubik Variable', 'Segoe UI', Tahoma, sans-serif"
-    fontSize: "11px"
-    fontWeight: 600
-    lineHeight: 1
-    letterSpacing: "0.08em"
 rounded:
   pill: "999px"
   field: "14px"
@@ -248,7 +232,7 @@ components:
 
 The page is a Magigoût box unfolded onto the table. Packaging yellow is the ground of everything, the box's red top flap carries the masthead, and the white back label becomes the order form. The two packs stand side by side as cut-out packshots, and a drawn arrow under each points down to that pack's contents, written out as a plain list: how many boxes of what, how many units per box, and which flavours.
 
-The system is warm, dense and direct, built for a phone held in one hand. One rounded Arabic sans sets everything from the masthead label to the price numerals, always heavy where it matters (800 for prices, counts and titles). Ink is roast brown, never grey. Surfaces are flat colour with printed details (dashed rules, round radio seals) and only soft, low shadows that lift real objects: the packshots, the paper label, the red button. The page is right to left Arabic (`lang="ar" dir="rtl"`) throughout.
+The system is warm, dense and direct, built for a phone held in one hand. One rounded Arabic sans sets everything from the headline to the price numerals, always heavy where it matters (800 for prices, counts and titles). Ink is roast brown, never grey. Surfaces are flat colour with printed details (dashed rules, round radio seals) and only soft, low shadows that lift real objects: the packshots, the paper label, the red button. The page is right to left Arabic (`lang="ar" dir="rtl"`) throughout.
 
 The one moment of motion is the stamp: choosing a pack presses its radio like a carton seal, and the other pack recedes, its photo faded and its list in soft roast. Nothing enters on scroll.
 
@@ -302,7 +286,6 @@ A packaging palette: saturated carton yellow and flap red, roast-brown ink and w
 ### Hierarchy
 - **Display** (800, clamp(36px, 10.5vw, 56px), line-height 1, -0.02em, tabular numerals): pack prices only, with the دج unit beside them in **Display Unit** (700, 18px).
 - **Headline** (800, clamp(25px, 6.6vw, 38px), 1.2, balanced wrap): the single page heading.
-- **Masthead** (800, 27px; **Masthead Wide** 32px from 720px): the set-text name on the flap label.
 - **Slogan** (800, 21px): the footer slogan in deep red.
 - **Title** (800, 22px, 1.3): the order panel header and the sent confirmation.
 - **List Count** (800, 22px; **List Count Wide** 27px from 720px, tabular): the bold box count that opens each contents item.
@@ -315,7 +298,6 @@ A packaging palette: saturated carton yellow and flap red, roast-brown ink and w
 - **Label** (700, 15.5px): field labels and legends.
 - **Pack Name** (700, 16px; **Pack Name Wide** 19px from 720px): the name beside each pack's radio seal.
 - **Error** (600, 14px): field error messages in deep red. The cash-on-delivery line is 14.5px/500 in soft roast.
-- The small Latin name under the masthead label is 11px/600 at 0.08em.
 
 ### Named Rules
 **The One Face Rule.** Rubik sets every word and numeral. Hierarchy comes from weight (500 to 800) and size, never from a second family.
@@ -332,7 +314,6 @@ Depth comes from flat stacked materials (yellow ground, red flap, paper label) w
 
 ### Shadow Vocabulary
 - **Flap fold** (`box-shadow: 0 8px 16px -10px rgb(74 8 4 / 0.6)`): under the masthead flap.
-- **Flap label** (`box-shadow: inset 0 0 0 2px #b5130e, 0 0 0 3px #fff, 0 6px 12px -6px rgb(74 8 4 / 0.7)`): the red-in-white ring and contact shadow of the masthead label.
 - **Packshot** (`filter: drop-shadow(0 8px 9px rgb(90 50 0 / 0.3))`): under the cut-out packs; 0.16 when receded.
 - **Paper label** (`box-shadow: 0 22px 40px -26px rgb(74 40 0 / 0.8)`): under the order panel.
 - **Red button** (`box-shadow: 0 12px 20px -12px rgb(140 15 11 / 0.9)`): under the full-width order button.
@@ -343,7 +324,7 @@ Depth comes from flat stacked materials (yellow ground, red flap, paper label) w
 
 ## Shapes
 
-Rounded carton forms. The masthead label and the button's price pill are full pills (999px). Controls are softly rounded (14px fields and options, 16px buttons, 18px sticky bar); the paper label (24px) and pack tiles (22px) are the largest radii. Radios and the sent stamp are perfect circles. Printed details recur: dashed rules between contents items, dashed recap and summary borders, and the round radio seals that stamp the chosen pack. Borders are heavy and solid (2px ink on fields and the panel, 2.5px on radios). Arrows and icons are drawn inline SVG in one stroke weight.
+Rounded carton forms. The button's price pill is a full pill (999px). Controls are softly rounded (14px fields and options, 16px buttons, 18px sticky bar); the paper label (24px) and pack tiles (22px) are the largest radii. Radios and the sent stamp are perfect circles. Printed details recur: dashed rules between contents items, dashed recap and summary borders, and the round radio seals that stamp the chosen pack. Borders are heavy and solid (2px ink on fields and the panel, 2.5px on radios). Arrows and icons are drawn inline SVG in one stroke weight.
 
 ## Components
 
@@ -373,7 +354,7 @@ Plain written contents under each pack's arrow (`.contents` > `ul.list[data-pack
 - **Error:** red border, Error Field Blush fill, and a deep-red 14px/600 message with an alert icon below the field. Form-level problems use a red-bordered alert block on Alert Blush.
 
 ### Navigation
-None. The masthead flap is the only header: a red band with a centred white pill label (ring of red inside white) holding ماجيقو and the small Latin name, nothing else.
+None. The masthead flap is the only header: a red band holding the brand logo (the white Magigoût flag, public/logo.webp), centred, 212px wide and 264px from 720px, nothing else.
 
 ### Radio Seal (signature)
 A 26px circle with a 2.5px ink ring on paper. Selecting it fills it flap red with a deep-red ring and stamps a white check in: `stamp` keyframes from `scale(1.6) rotate(-16deg)` to none, 0.34s on the exponential ease-out (`cubic-bezier(0.16, 1, 0.3, 1)`), transform only, from a visible state. The sent confirmation reuses the same stamp at 64px (0.42s).

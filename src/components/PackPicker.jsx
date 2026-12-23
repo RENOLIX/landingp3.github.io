@@ -9,7 +9,6 @@ export default function PackPicker({ choice, onChoose }) {
     <section className="packs" aria-labelledby="packs-title" data-choice={choice || undefined}>
       <div className="intro">
         <h1 id="packs-title">اختر التشكيلة التي تناسبك</h1>
-        <p>التوصيل إلى المنزل أو إلى المكتب، والدفع عند الاستلام.</p>
       </div>
 
       <div className="packs__grid" role="radiogroup" aria-labelledby="packs-title">

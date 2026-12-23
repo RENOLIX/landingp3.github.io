@@ -1,4 +1,4 @@
 {
-  "prompt": "Origin, not generated: product photo cut out from the @magigoutalgerie Instagram post of 15 December 2025, slide 2/5 'التشكيلة الأولى' (1000 دج), supplied by the client as a screenshot. Background removed with @imgly/background-removal-node 1.4.5 (medium model); the slide's arrows and printed captions removed by keeping only the product components; trimmed with sharp and exported as WebP (quality 86, lossless-quality alpha).",
+  "prompt": "Origin, not generated: product photo cut out from the @magigoutalgerie Instagram post of 15 December 2025, slide 2/5 'التشكيلة الأولى' (1000 دج), supplied by the client as a screenshot. Background removed with @imgly/background-removal-node 1.4.5 (medium model); the slide's arrows and printed captions removed by keeping only the product components; trimmed with sharp and exported as WebP (quality 86, lossless-quality alpha). On 23 December 2026, at the client's request, the two small boxes (cheese, harira) were moved with sharp from the lower left to the lower right, under the big boxes, and the empty margin trimmed.",
   "createdAt": "2026-12-21T17:40:16.105Z"
 }

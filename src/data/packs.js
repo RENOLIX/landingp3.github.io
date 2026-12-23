@@ -13,7 +13,7 @@ export const PACKS = [
     id: 'pack-1',
     name: 'التشكيلة الأولى',
     price: 1000,
-    image: { src: 'packs/pack-1.webp', width: 642, height: 617 },
+    image: { src: 'packs/pack-1-v2.webp', width: 642, height: 617 },
     alt: 'التشكيلة الأولى: ثلاث علب كبيرة من أكياس ماجيقو بنكهة الدجاج والخروف والبقر، وعلبتان صغيرتان بنكهة الجبن والحريرة',
     contents: {
       sachets30: { count: 3, flavours: ['دجاج', 'خروف', 'بقر'] },

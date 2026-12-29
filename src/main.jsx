@@ -9,3 +9,6 @@ createRoot(document.getElementById('root')).render(
     <App />
   </StrictMode>,
 )
+
+// le pixel Meta (index.html) se charge une fois la page affichée
+requestAnimationFrame(() => setTimeout(() => window.loadPixel()))

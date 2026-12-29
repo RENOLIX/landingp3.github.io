@@ -15,8 +15,29 @@
     <link rel="preload" as="image" href="./packs/pack-1-v2.webp" type="image/webp" />
     <link rel="preload" as="image" href="./packs/pack-2.webp" type="image/webp" />
     <script src="./config.js"></script>
+
+    <!-- Pixel Meta : compte les visites. Chaque commande enregistrée est comptée dans src/lib/pixel.js.
+         Le fichier de Meta est lourd : il part dès que la page est affichée (src/main.jsx), au bout de 5 secondes sinon.
+         Chargé tout de suite, il retarderait l'affichage sur une connexion lente. -->
+    <script>
+      var loadPixel = function () {
+        loadPixel = function () {};
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '1020457294045330');
+        fbq('track', 'PageView');
+      };
+      setTimeout(function () { loadPixel(); }, 5000);
+    </script>
   </head>
   <body>
+    <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1020457294045330&amp;ev=PageView&amp;noscript=1" /></noscript>
     <div id="root"></div>
     <noscript>فعّل JavaScript لتتمكن من الطلب.</noscript>
     <script type="module" src="/src/main.jsx"></script>

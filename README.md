@@ -29,6 +29,13 @@ On peut en remplir plusieurs : la commande part partout où c'est configuré.
 - [`hebergement/commande.php`](hebergement/commande.php) vérifie la commande et l'ajoute à `commandes-magigout/commandes.csv`, dans le dossier personnel du compte, hors de `public_html` : aucune adresse web n'ouvre ce fichier. PHP 7.4 ou plus récent.
 - [`hebergement/commandes/`](hebergement/commandes/index.php) affiche la liste et la télécharge pour Excel. Elle s'ouvre avec un compte administrateur du WordPress du site ; sans connexion, elle renvoie vers la page de connexion WordPress.
 
+## Pixel Meta
+
+L'identifiant est dans [`index.html`](index.html), deux fois : dans le script et dans la balise `noscript`. Le pixel compte :
+
+- `PageView` à chaque visite ;
+- `Purchase` à chaque commande enregistrée, au prix du pack sans la livraison, en DZD ([`src/lib/pixel.js`](src/lib/pixel.js)).
+
 ## Travailler en local
 
 ```bash

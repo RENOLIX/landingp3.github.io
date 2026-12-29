@@ -3,6 +3,7 @@ import { PACKS, formatPrice } from '../data/packs.js'
 import { WILAYAS } from '../data/wilayas.js'
 import { MODES, deliveryQuote } from '../data/delivery.js'
 import { formatPhone, isAlgerianMobile, normalizePhone, sendOrder } from './order.js'
+import { trackPurchase } from './pixel.js'
 
 const EMPTY = { pack: '', nom: '', telephone: '', wilaya: '', commune: '', mode: 'domicile', adresse: '' }
 
@@ -85,6 +86,8 @@ export function useOrderForm() {
       // WhatsApp opens from a button in the confirmation (a direct tap), never as a pop-up after the request
       setSentOrder({ ...order, whatsappUrl: result.whatsappUrl, whatsappOnly: !!result.whatsappOnly })
       setStatus({ state: 'sent' })
+      // on WhatsApp the customer still has to press send, so nothing is counted yet
+      if (!result.whatsappOnly) trackPurchase(pack)
     } else {
       setStatus({ state: 'failed', reason: result.reason, whatsappUrl: result.whatsappUrl })
     }

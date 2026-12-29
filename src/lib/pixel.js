@@ -1,5 +1,6 @@
 // Pixel Meta (son code est dans index.html) : chaque commande enregistrée compte comme un achat,
-// au prix du pack, sans la livraison. Ni le nom, ni le téléphone, ni l'adresse du client ne sont transmis.
+// au prix du pack, sans la livraison. Ce fichier ne transmet rien sur le client.
+// Le script de Meta, lui, envoie le téléphone haché : c'est la « correspondance avancée automatique » du pixel (voir README).
 
 export function trackPurchase(pack) {
   try {

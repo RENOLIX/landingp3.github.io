@@ -36,6 +36,8 @@ L'identifiant est dans [`index.html`](index.html), deux fois : dans le script et
 - `PageView` à chaque visite ;
 - `Purchase` à chaque commande enregistrée, au prix du pack sans la livraison, en DZD ([`src/lib/pixel.js`](src/lib/pixel.js)).
 
+La « correspondance avancée automatique » est activée dans les paramètres de ce pixel chez Meta : à chaque commande, son script envoie aussi le téléphone du client, haché. Elle se désactive dans le Gestionnaire d'évènements, sans toucher à la page.
+
 ## Travailler en local
 
 ```bash

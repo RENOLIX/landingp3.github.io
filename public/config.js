@@ -1,7 +1,8 @@
 // Réception des commandes de la landing Magigoût.
-// Remplis au moins une option puis pousse sur GitHub : le site se redéploie tout seul.
-// Tant que les trois sont vides, le formulaire n'envoie rien et le dit clairement au visiteur.
+// Une seule option suffit. Si toutes sont vides, le formulaire n'envoie rien et le dit clairement au visiteur.
 window.MAGIGOUT_CONFIG = {
+  // Hébergement cPanel (dossier hebergement/) : liste des commandes sur https://www.magimixalgerie.com/magigout/commandes/
+  orderEndpoint: "https://www.magimixalgerie.com/magigout/commande.php",
   // URL /exec de l'application Web Google Apps Script (voir tools/google-apps-script.gs) : une ligne par commande dans Google Sheets.
   googleSheetUrl: "",
   // Clé d'accès Web3Forms (https://web3forms.com) : chaque commande arrive par e-mail.

@@ -1,4 +1,4 @@
-// Envoi des commandes : Google Sheets, Web3Forms et/ou WhatsApp selon public/config.js.
+// Envoi des commandes : hébergement cPanel, Google Sheets, Web3Forms et/ou WhatsApp selon public/config.js.
 
 const EASTERN_DIGITS = /[\u0660-\u0669\u06F0-\u06F9]/g
 
@@ -24,6 +24,7 @@ export const formatPhone = (p) => (p.length === 10 ? `${p.slice(0, 4)} ${p.slice
 
 export function receptionChannels(cfg = window.MAGIGOUT_CONFIG || {}) {
   return {
+    endpoint: String(cfg.orderEndpoint || '').trim(),
     sheet: String(cfg.googleSheetUrl || '').trim(),
     web3forms: String(cfg.web3formsAccessKey || '').trim(),
     whatsapp: String(cfg.whatsappNumber || '').replace(/\D/g, ''),
@@ -56,6 +57,12 @@ async function fetchWithTimeout(url, options, ms = 15000) {
   }
 }
 
+async function postEndpoint(url, order) {
+  const res = await fetchWithTimeout(url, { method: 'POST', body: new URLSearchParams(order) })
+  const data = await res.json().catch(() => ({}))
+  return res.ok && data.ok === true
+}
+
 async function postSheet(url, order) {
   // Apps Script ne renvoie pas d'en-têtes CORS : réponse opaque, on sait seulement que la requête est arrivée chez Google.
   await fetchWithTimeout(url, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(order) })
@@ -81,6 +88,7 @@ async function postWeb3Forms(accessKey, order) {
 export async function sendOrder(order) {
   const ch = receptionChannels()
   const jobs = []
+  if (ch.endpoint) jobs.push(postEndpoint(ch.endpoint, order))
   if (ch.sheet) jobs.push(postSheet(ch.sheet, order))
   if (ch.web3forms) jobs.push(postWeb3Forms(ch.web3forms, order))
   const whatsappUrl = ch.whatsapp ? whatsappLink(ch.whatsapp, order) : null

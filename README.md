@@ -7,19 +7,27 @@ Page de commande en arabe pour les deux packs Magigoût :
 
 Le visiteur choisit son pack, remplit le formulaire (nom, téléphone, wilaya, commune, livraison à domicile ou au bureau), voit le total et paie à la livraison.
 
-En ligne : https://renolix.github.io/landingp3.github.io/
+En ligne : https://magimixalgerie.com/magigout/
+
+Copie sur GitHub Pages : https://renolix.github.io/landingp3.github.io/
 
 ## Recevoir les commandes
 
-Tout se règle dans [`public/config.js`](public/config.js), sans toucher au code React. Tant que les trois champs sont vides, le formulaire n'envoie rien et prévient le visiteur que la commande n'est pas partie.
+Tout se règle dans [`public/config.js`](public/config.js), sans toucher au code React. Tant que tous les champs sont vides, le formulaire n'envoie rien et prévient le visiteur que la commande n'est pas partie.
 
 | Option | Ce qu'il faut mettre | Résultat |
 |---|---|---|
+| Hébergement cPanel | `orderEndpoint` : l'adresse de `commande.php` (déjà rempli) | une ligne par commande sur `/magigout/commandes/` et dans `commandes-magigout/commandes.csv` |
 | Google Sheets | `googleSheetUrl` : l'URL `/exec` du script [`tools/google-apps-script.gs`](tools/google-apps-script.gs) (les étapes sont en haut du fichier) | une ligne par commande dans l'onglet « Commandes » |
 | E-mail | `web3formsAccessKey` : une clé gratuite de https://web3forms.com | un e-mail par commande |
 | WhatsApp | `whatsappNumber` : le numéro au format international, chiffres seulement (ex. `213550000000`) | après validation, un bouton ouvre WhatsApp avec la commande pré-remplie ; le client doit appuyer sur « envoyer » |
 
 On peut en remplir plusieurs : la commande part partout où c'est configuré.
+
+### Commandes sur l'hébergement cPanel
+
+- [`hebergement/commande.php`](hebergement/commande.php) vérifie la commande et l'ajoute à `commandes-magigout/commandes.csv`, dans le dossier personnel du compte, hors de `public_html` : aucune adresse web n'ouvre ce fichier. PHP 7.4 ou plus récent.
+- [`hebergement/commandes/`](hebergement/commandes/index.php) affiche la liste et la télécharge pour Excel. La page reste fermée tant que le dossier `public_html/magigout/commandes` n'a pas de mot de passe dans cPanel, « Confidentialité du répertoire ».
 
 ## Travailler en local
 
@@ -33,6 +41,8 @@ npm run dev
 ## Mise en ligne
 
 Chaque push sur `main` relance le workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), qui construit la page et la publie sur GitHub Pages.
+
+Pour l'hébergement cPanel, la mise à jour se fait à la main : `npm run hebergement` prépare `dist-hebergement/magigout.zip`, à extraire dans `public_html/`. Le fichier des commandes et le `.htaccess` de `commandes/` (où cPanel note le mot de passe) ne doivent pas être écrasés.
 
 ## Prix de livraison
 

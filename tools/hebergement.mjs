@@ -6,7 +6,7 @@ import { crc32, deflateRawSync } from 'node:zlib'
 const root = 'dist-hebergement'
 const out = `${root}/magigout`
 rmSync(root, { recursive: true, force: true })
-cpSync('dist', out, { recursive: true })
+cpSync('dist', out, { recursive: true, filter: (f) => !f.endsWith('.webp.json') }) // les notes d'origine des photos restent dans le dépôt
 cpSync('hebergement', out, { recursive: true })
 
 const now = new Date()

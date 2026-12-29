@@ -1,4 +1,0 @@
-# Le mot de passe se règle dans cPanel > Confidentialité du répertoire.
-# Sans ces deux lignes, WordPress remplace la demande de mot de passe par sa page 404.
-ErrorDocument 401 default
-RewriteEngine Off

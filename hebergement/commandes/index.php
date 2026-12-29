@@ -1,17 +1,37 @@
 <?php
-// Liste des commandes. N'affiche rien tant que le dossier n'est pas protégé par un mot de passe dans cPanel.
-require dirname(__DIR__) . '/stockage.php';
+// Liste des commandes, réservée aux administrateurs du WordPress installé à la racine du site.
+define('DONOTCACHEPAGE', true); // les extensions de cache ne doivent jamais garder cette page
 
-header('Cache-Control: no-store');
-header('X-Robots-Tag: noindex, nofollow');
-header('X-Frame-Options: DENY');
-header("Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'");
-
-if (empty($_SERVER['REMOTE_USER']) && empty($_SERVER['REDIRECT_REMOTE_USER'])) {
+$wordpress = dirname(__DIR__, 2) . '/wp-load.php';
+if (!is_file($wordpress)) {
     http_response_code(403);
     header('Content-Type: text/plain; charset=utf-8');
-    exit("Page fermée : protège d'abord ce dossier par un mot de passe dans cPanel (Confidentialité du répertoire).");
+    exit('Page fermée : WordPress est introuvable.');
 }
+require $wordpress;
+require dirname(__DIR__) . '/stockage.php';
+
+nocache_headers();
+header('X-Robots-Tag: noindex, nofollow');
+
+// La connexion WordPress ne vaut que pour l'adresse principale du site (avec www)
+$hote = wp_parse_url(home_url(), PHP_URL_HOST);
+if (strcasecmp($_SERVER['HTTP_HOST'] ?? '', $hote) !== 0) {
+    wp_safe_redirect(home_url('/magigout/commandes/'));
+    exit;
+}
+if (!is_user_logged_in()) {
+    auth_redirect(); // page de connexion WordPress, puis retour ici
+    exit;
+}
+if (!current_user_can('manage_options')) {
+    http_response_code(403);
+    header('Content-Type: text/plain; charset=utf-8');
+    exit('Cette page est réservée aux administrateurs du site.');
+}
+
+header('X-Frame-Options: DENY');
+header("Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'");
 
 if (isset($_GET['csv'])) {
     $fichier = fichier_commandes();

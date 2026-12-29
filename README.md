@@ -27,7 +27,7 @@ On peut en remplir plusieurs : la commande part partout où c'est configuré.
 ### Commandes sur l'hébergement cPanel
 
 - [`hebergement/commande.php`](hebergement/commande.php) vérifie la commande et l'ajoute à `commandes-magigout/commandes.csv`, dans le dossier personnel du compte, hors de `public_html` : aucune adresse web n'ouvre ce fichier. PHP 7.4 ou plus récent.
-- [`hebergement/commandes/`](hebergement/commandes/index.php) affiche la liste et la télécharge pour Excel. La page reste fermée tant que le dossier `public_html/magigout/commandes` n'a pas de mot de passe dans cPanel, « Confidentialité du répertoire ».
+- [`hebergement/commandes/`](hebergement/commandes/index.php) affiche la liste et la télécharge pour Excel. Elle s'ouvre avec un compte administrateur du WordPress du site ; sans connexion, elle renvoie vers la page de connexion WordPress.
 
 ## Travailler en local
 
@@ -42,7 +42,7 @@ npm run dev
 
 Chaque push sur `main` relance le workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), qui construit la page et la publie sur GitHub Pages.
 
-Pour l'hébergement cPanel, la mise à jour se fait à la main : `npm run hebergement` prépare `dist-hebergement/magigout.zip`, à extraire dans `public_html/`. Le fichier des commandes et le `.htaccess` de `commandes/` (où cPanel note le mot de passe) ne doivent pas être écrasés.
+Pour l'hébergement cPanel, la mise à jour se fait à la main : `npm run hebergement` prépare `dist-hebergement/magigout.zip`, à extraire dans `public_html/`. Le fichier des commandes est ailleurs, il n'est pas touché.
 
 ## Prix de livraison
 
